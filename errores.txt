@@ -2278,3 +2278,9 @@
 2026-11-28T17:48 https://www.twitch.tv/auronplay/clip/MildGiantDogMcaT-wsZDtvFlvcM2CG6v descartado: no es bueno (nada, nota 3: Es una jugada normal sin gracia ni momento impactante que destacar.)
 2026-11-28T17:49 https://www.twitch.tv/auronplay/clip/TriangularWrongCoffeeGivePLZ-iMg9dr0OcEUodLEK Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-11-28T17:49 https://www.twitch.tv/thegrefg/clip/GracefulDrabRadishFutureMan-FEqBLAydOfOnjTpR descartado: no es bueno (nada, nota 3: Es un juego que no es GTA VI, clickbait con el easter egg falso.)
+2026-11-28T22:37 https://www.twitch.tv/peereira7/clip/SpookyGiftedRadishPeoplesChamp-pv5edzs_qkQIF-N_ descartado: no es bueno (nada, nota 3: Es una situacion de stream personal sin relevancia ni gracia universal.)
+2026-11-28T22:38 https://www.twitch.tv/paache_/clip/QuaintHyperSandwichThisIsSparta-gCKWcFse7py1V8Ih Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-28T22:39 https://www.twitch.tv/peereira7/clip/GentleSeductiveWrenNotATK-nZiUNuvr6UwWMovq Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-28T22:39 https://www.twitch.tv/rubius/clip/InspiringGlamorousPandaUncleNox-TXaJ7WnxfYysJ0Qw Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-28T22:41 https://www.twitch.tv/skain/clip/GenerousObliviousSlothGivePLZ-dM2nBsaH9kH0QaEr Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-28T22:41 https://www.twitch.tv/tvander/clip/NeighborlyDeafPepperNomNom-83LKLDuntvPPsbAe Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
