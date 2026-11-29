@@ -2321,3 +2321,9 @@
 2026-11-29T07:48 https://www.twitch.tv/thegrefg/clip/HardColdbloodedMinkBCouch-7k0EjlsoWpz25zes descartado: no es bueno (nada, nota 3: Charla larga sobre Fortnite y anécdotas sin contexto visual relevante de GTA.)
 2026-11-29T07:49 https://www.twitch.tv/thegrefg/clip/CredulousBumblingMelonPlanking-LqD3IdLoNF4aHpOl Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-11-29T07:50 https://www.twitch.tv/delt4forc3/clip/GoodObeseOrangeDancingBanana-SUdxLqyUcRWmst1Q Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-29T16:30 https://www.twitch.tv/peereira7/clip/ZanyTubularMeatloafFrankerZ-178fjkt4E1Ri9-XD Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-29T16:31 https://www.twitch.tv/peereira7/clip/AliveAltruisticSandstormBuddhaBar-1zBl-R9p_91y4t4r Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-29T16:31 https://www.twitch.tv/paache_/clip/FrigidBadAntelopeWOOP-Yg6T8yqNfUuH8L-w Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-29T16:32 https://www.twitch.tv/adcshiiro/clip/BumblingOddUdonPJSalt-N53evoYkzWiBBCXx descartado: no es bueno (nada, nota 3: Es una charla técnica sobre una jugada del League of Legends sin gracia ni epicidad.)
+2026-11-29T16:32 https://www.twitch.tv/agustin51/clip/BlightedWiseDeerBabyRage-QzF_7VOkzmlPZImk descartado: no es bueno (nada, nota 2: Contenido polémico y de charla irrelevante, no aporta nada a la comunidad de juegos.)
+2026-11-29T16:32 https://www.twitch.tv/adcshiiro/clip/ZanyTriangularWebSmoocherZ-9OlDkO6Kh3OZnIgW descartado: no es bueno (nada, nota 3: Es una jugada normal de League of Legends sin nada especialmente gracioso ni impactante.)
