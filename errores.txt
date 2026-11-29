@@ -2347,3 +2347,9 @@
 2026-11-29T18:08 https://www.twitch.tv/auronplay/clip/RespectfulFaithfulFlamingoRalpherZ-LagiYoJ0-nGmeyG7 descartado: no es bueno (nada, nota 3: Solo se ve al personaje caminando por una casa sin que ocurra nada relevante.)
 2026-11-29T18:08 https://www.twitch.tv/auronplay/clip/CheerfulPunchyPicklesCclamChamp-2pbHwO6YCzEgrWY8 descartado: no es bueno (nada, nota 3: Es una conversacion normal de una tienda del juego sin ninguna reaccion destacable.)
 2026-11-29T18:08 https://www.twitch.tv/vegetta777/clip/ConcernedPoisedLemurRaccAttack-ZvCQtXTUG28OPTSF descartado: no es bueno (nada, nota 3: Es solo el cierre de un directo conduciendo sin que ocurra nada relevante.)
+2026-11-29T22:54 https://www.twitch.tv/elxokas/clip/AntsyBitterCurlewNononoCat-S9JuVJ54Lubr-fMs descartado: no es bueno (nada, nota 3: Es opinion politica y polemica, requiere contexto y no encaja en humor ni gaming.)
+2026-11-29T22:55 https://www.twitch.tv/elxokas/clip/VastTentativeCurlewGivePLZ-3aBu3KBMItoxNM05 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-29T22:57 https://www.twitch.tv/peereira7/clip/DeafArbitraryFriseeHeyGirl-srKZfFl9MYj3lu4- Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-29T22:57 https://www.twitch.tv/peereira7/clip/PerfectPeppyStrawberryCmonBruh-ugDbuDMXzZrTq01H Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-11-29T22:57 https://www.twitch.tv/rubius/clip/GiftedSmokyWerewolfKappa-DTdk9UPN5hfe55Ei descartado: no es bueno (nada, nota 3: Rubius solo comenta una jugada sin gracia ni ninguna reaccion destacable.)
+2026-11-29T22:58 https://www.twitch.tv/rubius/clip/HelplessHungryJayPMSTwin-TQVShudT-K8zXY9r descartado: no es bueno (nada, nota 3: Es solo Rubius probando una moto y hablando, sin ninguna situación realmente graciosa o épica.)
