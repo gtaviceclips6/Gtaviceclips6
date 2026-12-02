@@ -2446,3 +2446,9 @@
 2026-12-02T03:09 https://www.twitch.tv/auronplay/clip/AmericanObliqueWalrusSquadGoals-eDljDyqh5n3xFkPS descartado: no es bueno (nada, nota 3: Charla aleatoria del chat y risas sin contexto que no interesan fuera del directo.)
 2026-12-02T03:09 https://www.twitch.tv/rubius/clip/DirtyHelpfulKuduGrammarKing-hNakLrIuQwluyiL3 descartado: no es bueno (nada, nota 3: Rubius comente una jugada sin gracia especial ni momento impactante.)
 2026-12-02T03:11 https://www.twitch.tv/auronplay/clip/RespectfulJollyCaterpillarAllenHuhu-Y29ljfiBmhhSdfkQ Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-02T07:17 https://www.twitch.tv/thegrefg/clip/CreativeWimpyEyeballKeyboardCat-wcI0X7SDgXTMAbsQ descartado: no es bueno (nada, nota 3: Solo se ve al personaje de pie en las vías y TheGrefg dice un nombre sin gracia.)
+2026-12-02T07:19 https://www.twitch.tv/thegrefg/clip/SassyAntsyLarkDatBoi-DobSGYjQ67rPWugO Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-02T07:19 https://www.twitch.tv/mictia00/clip/FrailCourteousSashimiCmonBruh-B0NOfJHFhXl3qvX7 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-02T07:20 https://www.twitch.tv/peereira7/clip/SincereFrigidSwanWoofer-zK1QqHu2C8evXbMc descartado: no es bueno (nada, nota 3: Falta contexto claro y es una charla aleatoria del streamer.)
+2026-12-02T07:20 https://www.twitch.tv/jaadezz/clip/BetterCogentSangYee-xEr07e4tiYRHPTjY descartado: no es bueno (nada, nota 3: Es un clip de Albion Online con jerga muy local y sin contexto claro para TikTok.)
+2026-12-02T07:20 https://www.twitch.tv/peereira7/clip/LovelySquareRuffPJSalt-CJB_RE5vvgxaMpy5 descartado: no es bueno (nada, nota 3: Falta contexto claro y solo hablan sin que ocurra nada gracioso.)
