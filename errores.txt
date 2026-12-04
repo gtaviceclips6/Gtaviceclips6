@@ -2498,3 +2498,7 @@
 2026-12-04T04:45 https://www.twitch.tv/alexby11/clip/IronicSpinelessPanSoonerLater-AzPgcw2M4KupccGD descartado: no es bueno (nada, nota 3: Es solo Alexby charlando sobre sus horas de juego, sin gracia ni acción destacable.)
 2026-12-04T04:46 https://www.twitch.tv/crystalmolly/clip/CaringLightRabbitPlanking-D2haiLZAW68irZ_j Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-04T04:46 https://www.twitch.tv/stepz2/clip/ThoughtfulObliqueHeronKappaWealth-KPhqETAzIFkw8iIp descartado: no es bueno (nada, nota 3: Es una jugada normal de League of Legends que solo interesa a su comunidad.)
+2026-12-04T07:04 https://www.twitch.tv/cursedfiber78/clip/IronicWittyApeSquadGoals-UZaM6sTGJB_HWW7x descartado: no es bueno (nada, nota 3: Conversacion random sobre un bingo y juegos sin gracia ni contexto suficiente.)
+2026-12-04T07:04 https://www.twitch.tv/cursedfiber78/clip/GiftedRelatedMuleFloof-0yUBUeF5gby2TwRu descartado: no es bueno (nada, nota 3: Es solo el streamer leyendo casillas de un bingo sin contexto gracioso real.)
+2026-12-04T07:05 https://www.twitch.tv/thegrefg/clip/InexpensiveWiseSashimiGOWSkull-XTRoCaKmdnMGzH14 descartado: no es bueno (nada, nota 3: Es un menú de pausa y un juego que no es GTA, falta contexto.)
+2026-12-04T07:06 https://www.twitch.tv/peereira7/clip/ExuberantGeniusAppleHeyGuys-Evw7ggs5kyb-Z2VO descartado: no es bueno (nada, nota 3: Falta contexto claro y es charla de streamers sin gracia especial.)
