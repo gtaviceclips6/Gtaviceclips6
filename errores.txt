@@ -2547,3 +2547,6 @@
 2026-12-04T22:51 https://www.twitch.tv/alexby11/clip/DelightfulSmoggyMochaRedCoat-sMr_y1uI6q3kKSis Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-04T22:52 https://www.twitch.tv/vegetta777/clip/GiantThoughtfulShrimpKappaWealth-Zl1nZgxrC5eTETmC Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-04T22:53 https://www.twitch.tv/thegrefg/clip/ZealousSmokyHerbsLeeroyJenkins-YlLnBDOq6lcwzwBG Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-04T23:31 https://www.twitch.tv/paache_/clip/NiceEvilThymePeteZarollTie-9ij1p0Cw300I_XUo Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-04T23:31 https://www.twitch.tv/peereira7/clip/PrettiestPhilanthropicNostrilLitty-pK0Md5DZHOd1t9bf descartado: no es bueno (nada, nota 3: Es una charla sin contexto claro ni golpe de gracia para redes.)
+2026-12-04T23:32 https://www.twitch.tv/marinaifx/clip/AbstemiousAttractiveGorillaHassaanChop-2F4LDkghTpF0LiGL descartado: no es bueno (nada, nota 3: Comentario de stream sin contexto gracioso ni impacto visual para redes.)
