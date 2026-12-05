@@ -2576,3 +2576,9 @@
 2026-12-05T08:22 https://www.twitch.tv/rubius/clip/AthleticThankfulOpossumMikeHogu-qCYySBp88-0-vuxz Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-05T08:25 https://www.twitch.tv/thegrefg/clip/CorrectGlamorousCrabFunRun-SVjOH9Cpy6vox45g Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-05T08:26 https://www.twitch.tv/larissa2468/clip/ConsiderateGracefulRadicchioCoolStoryBro-107-OmAGZjfLeaQp descartado: no es bueno (nada, nota 3: Charla sin sentido y confusa, falta contexto y humor claro para redes.)
+2026-12-05T16:33 https://www.twitch.tv/ache/clip/CloudyCrowdedDugongPeteZaroll-tWhvm-QByxIQNYCI descartado: no es bueno (nada, nota 1: Es un tutorial aburrido de cómo vincular cuentas, cero gracioso y sin acción.)
+2026-12-05T16:34 https://www.twitch.tv/werlyb/clip/SincereRenownedBottleFUNgineer-D5qjpa5ve4LLpBP9 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-05T16:34 https://www.twitch.tv/ibai/clip/TemperedArbitraryVanillaRitzMitz-l0EGoqurt7mID2SI Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-05T16:34 https://www.twitch.tv/vicens/clip/RamshackleBetterBasenjiSMOrc-zw0UzBHixJNhqbcR descartado: no es bueno (nada, nota 3: Es el streamer hablando solo sin ninguna situación graciosa o relevante.)
+2026-12-05T16:35 https://www.twitch.tv/ibai/clip/UnsightlyUglyShieldKappaRoss-aqVPmjJURBxI7_Yo descartado: no es bueno (nada, nota 3: Charla larga y técnica sobre League of Legends sin un remate gracioso claro.)
+2026-12-05T16:35 https://www.twitch.tv/miguelillo_rl/clip/PlayfulAlertJayJebaited-_jp6w435TruoaW-7 descartado: no es bueno (nada, nota 3: Conversación absurda de chat sin contexto ni gracia visual para redes.)
