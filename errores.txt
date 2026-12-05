@@ -2550,3 +2550,9 @@
 2026-12-04T23:31 https://www.twitch.tv/paache_/clip/NiceEvilThymePeteZarollTie-9ij1p0Cw300I_XUo Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-04T23:31 https://www.twitch.tv/peereira7/clip/PrettiestPhilanthropicNostrilLitty-pK0Md5DZHOd1t9bf descartado: no es bueno (nada, nota 3: Es una charla sin contexto claro ni golpe de gracia para redes.)
 2026-12-04T23:32 https://www.twitch.tv/marinaifx/clip/AbstemiousAttractiveGorillaHassaanChop-2F4LDkghTpF0LiGL descartado: no es bueno (nada, nota 3: Comentario de stream sin contexto gracioso ni impacto visual para redes.)
+2026-12-05T04:45 https://www.twitch.tv/thegrefg/clip/GleamingSuperScorpionMau5-F5B95sM3n9uJUM8v descartado: no es bueno (nada, nota 3: Solo un aterrizaje fallido normal sin gracia especial ni momento impactante.)
+2026-12-05T04:45 https://www.twitch.tv/thegrefg/clip/ShyGeniusPangolinJKanStyle--tVBhdx9NxyTNmbR Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-05T04:47 https://www.twitch.tv/staryuuki/clip/LuckyTawdryRaccoonTwitchRPG-iB0snKIyvNBsRPl5 descartado: no es bueno (nada, nota 3: Conversación aburrida y sin gracia con el chat sobre un cosplay que no va a hacer.)
+2026-12-05T04:47 https://www.twitch.tv/staryuuki/clip/AthleticStupidBeeNotATK-cM5Za95GjSvolLez descartado: no es bueno (nada, nota 3: Es solo agradeciendo bits de forma repetitiva, no pasa nada gracioso ni impactante.)
+2026-12-05T04:48 https://www.twitch.tv/luchimichurri_/clip/TentativeScaryWrenMikeHogu-t7bf-zmJuMSzlPPy descartado: no es bueno (nada, nota 3: Conversacion privada de streamers que requiere mucho contexto y no es graciosa.)
+2026-12-05T04:49 https://www.twitch.tv/lolmechs/clip/MiniatureMiniatureKoupreyShadyLulu-OGdCqf5JnIiy8WOo Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
