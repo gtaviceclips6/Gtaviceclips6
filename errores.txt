@@ -2602,3 +2602,9 @@
 2026-12-05T18:19 https://www.twitch.tv/alexby11/clip/CourteousBeautifulPorcupineTooSpicy-aatdsNtnvPgcu3Yd descartado: no es bueno (nada, nota 3: Es una rabieta normal jugando, falta contexto y no destaca especialmente.)
 2026-12-05T18:20 https://www.twitch.tv/thegrefg/clip/CrazyBoredBarracudaHassanChop-fknkJIXGIIMp1JV8 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-05T18:21 https://www.twitch.tv/thegrefg/clip/BlightedZanyPieRuleFive-BkeYnrLclGIvWQ6u descartado: no es bueno (nada, nota 3: Es solo el menú de vestuario del juego sin ninguna reacción destacable de TheGrefg.)
+2026-12-05T22:49 https://www.twitch.tv/creativesergi/clip/SolidApatheticEyeballFUNgineer-6M8be4DIhr6xoVVU descartado: no es bueno (nada, nota 2: Es una pantalla de carga y charla aburrida sin contexto gracioso.)
+2026-12-05T22:50 https://www.twitch.tv/thegrefg/clip/RoughCrazyLampTakeNRG-DRps2S-nA6reEwdT Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-05T22:52 https://www.twitch.tv/illojuan/clip/SuaveCreativeAlpacaAMPEnergy-AMadxm1G2jo4ybbw Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-05T22:52 https://www.twitch.tv/illojuan/clip/CloudyMiniatureNightingaleChocolateRain-EZEnRpkKqoh_lHxB descartado: no es bueno (nada, nota 3: Es una charla normal buscando pistas, falta contexto y gracia.)
+2026-12-05T22:53 https://www.twitch.tv/ibai/clip/OnerousBetterMilkJonCarnage-UVGuRlHQJBth3SG7 descartado: no es bueno (nada, nota 3: Charla entre streamers sin contexto fuerte ni humor visual destacable para TikTok.)
+2026-12-05T22:53 https://www.twitch.tv/creativesergi/clip/ManlyMagnificentLlamaDxCat-v0k_-_Inu-Il8IW3 descartado: no es bueno (nada, nota 3: Es una reaccion estandard a un trailer sin momentos especialmente graciosos o impactantes.)
