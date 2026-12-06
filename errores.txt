@@ -2644,3 +2644,9 @@
 2026-12-06T07:52 https://www.twitch.tv/rubius/clip/RacyTubularFlamingoPRChase-P3ueH1MedFtYAqWf descartado: no es bueno (nada, nota 3: Es solo Rubius hablando de gimnasio mientras conduce de noche sin que pase nada relevante.)
 2026-12-06T07:52 https://www.twitch.tv/auronplay/clip/ConsiderateVastQueleaJKanStyle-SJ0UW2xXA23hpZcK descartado: no es bueno (nada, nota 3: Solo muestra a Auronplay cambiando ropa y corriendo sin que pase nada relevante.)
 2026-12-06T07:53 https://www.twitch.tv/rubius/clip/WiseSplendidLEDImGlitch-VtkM57iFV3wy8m6r descartado: no es bueno (nada, nota 4: Es una cinemática del juego y Rubius solo reacciona con silencio, sin aportar humor.)
+2026-12-06T16:36 https://www.twitch.tv/knekro/clip/SullenSuccessfulBunnyPicoMause-zBz2sOcsiLTRkZH2 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-06T16:37 https://www.twitch.tv/bystaxx/clip/PlayfulSquareCrocodileDoggo-asD49AfOVCgiQZsJ descartado: no es bueno (nada, nota 3: Es una jugada normal de desactivar bomba sin ninguna reaccion epica ni gracia.)
+2026-12-06T16:37 https://www.twitch.tv/bystaxx/clip/AdorableMoldyHerd4Head-Qv_Lf7nBxhMtm9Ax descartado: no es bueno (nada, nota 3: Muestra solo la navegacion por un perfil de Steam dentro del juego, sin gracia ni accion.)
+2026-12-06T16:37 https://www.twitch.tv/mi_miau/clip/AffluentBumblingHamGOWSkull-UbEDPVh_nLZGm_Xl descartado: no es bueno (nada, nota 3: Charla cotidiana sin gracia ni momentos impactantes para redes sociales.)
+2026-12-06T16:38 https://www.twitch.tv/knekro/clip/NimbleCleanMocha4Head-qLrimyPbwTR5pCCz descartado: no es bueno (nada, nota 3: Comentario aleatorio sin gracia real ni contexto visual interesante.)
+2026-12-06T16:38 https://www.twitch.tv/hawnktv/clip/AlertSillyPorcupineSoonerLater-FLDC1YcyxK78WrPO descartado: no es bueno (nada, nota 3: Es solo un monólogo presumiendo de oro en el juego sin gracia ni contexto visual.)
