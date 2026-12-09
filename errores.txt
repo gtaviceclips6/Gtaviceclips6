@@ -2810,3 +2810,7 @@
 2026-12-09T21:27 https://www.twitch.tv/mayichi/clip/BlindingCrispyApplePMSTwin-ANbRul_02N11c48y descartado: no es bueno (nada, nota 3: Comentario flojo de un susto sin gracia ni contexto suficiente para destacar.)
 2026-12-09T21:27 https://www.twitch.tv/auronplay/clip/AnnoyingObedientBananaDuDudu-5Q-xOKFOntsJQvew descartado: no es bueno (nada, nota 3: Es una charla casual del streamer sin ningunremate gracioso ni accion relevante.)
 2026-12-09T21:27 https://www.twitch.tv/auronplay/clip/ThoughtfulCrackyTofuYouWHY-yeD9DFsgQ5ZnvDFW descartado: no es bueno (nada, nota 3: Simplemente va a comprar ropa y la tienda está cerrada, falta humor o acción real.)
+2026-12-09T22:48 https://www.twitch.tv/rosdri_twitch/clip/OddUnsightlyWhaleSwiftRage-Hwc1sTfmNt9R84wr descartado: no es bueno (nada, nota 3: Es una jugada normal de Rocket League sin gracia ni epicidad suficiente.)
+2026-12-09T22:48 https://www.twitch.tv/illojuan/clip/AthleticGrotesqueEelHotPokket-Q3V_eOxvFLLi1QHz descartado: no es bueno (nada, nota 3: Comentario flojo y sin gracia que requiere contexto del juego.)
+2026-12-09T22:50 https://www.twitch.tv/rosdri_twitch/clip/FrigidAstuteKiwiRuleFive-pAmahr3tucg3DK3H descartado: no es bueno (nada, nota 3: Es una jugada competitiva de esports de Rocket League, no encaja en temática de GTA ni es especialmente gracioso.)
+2026-12-09T22:51 https://www.twitch.tv/illojuan/clip/SuspiciousTolerantCroissantKevinTurtle-zYnSbHYYUL86B98C descartado: no es bueno (nada, nota 3: Conversacion confusa y sin gracia que carece de contexto alguno para el espectador.)
