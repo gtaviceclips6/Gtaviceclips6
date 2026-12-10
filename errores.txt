@@ -2834,3 +2834,9 @@
 2026-12-10T10:01 https://www.twitch.tv/illojuan/clip/KnottyHealthyMosquitoVoHiYo-qaNCS1cXZzg8r00a descartado: no es bueno (nada, nota 3: Es un mod o juego externo, no es GTA 6 real y requiere contexto.)
 2026-12-10T10:01 https://www.twitch.tv/rubius/clip/TangentialKindElkPJSugar-DLYHgR0SINRfe0Fb descartado: no es bueno (nada, nota 3: Es una cinemática de misión con subtítulos, no pasa nada destacable ni gracioso.)
 2026-12-10T10:02 https://www.twitch.tv/rubius/clip/DreamyColorfulPieMcaT-gaQIrEB7_FK86ZTm descartado: no es bueno (nada, nota 3: Es solo Rubius gestionando inventario y dando instrucciones normales sin gracia ni salseo.)
+2026-12-10T11:35 https://www.twitch.tv/elxokas/clip/CuteCautiousStrawberryRickroll-rMTohkojIrpbXE2n Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-10T11:35 https://www.twitch.tv/mada/clip/SpineyBusyChickenDxCat-AkE6cRi2NcCcNw4f descartado: no es bueno (nada, nota 3: El streamer solo interactúa con un maletero de policía sin que ocurra nada gracioso.)
+2026-12-10T11:35 https://www.twitch.tv/getflakked/clip/BlueBetterMoonYouWHY-vuNdP3ePaDdYkKGM descartado: no es bueno (nada, nota 3: Es una jugada normal de League of Legends sin gracia ni momentos épicos.)
+2026-12-10T11:35 https://www.twitch.tv/evangelion0/clip/PluckyAbstruseLadiesGivePLZ-6C31-rqwq7chnMR_ descartado: no es bueno (nada, nota 3: Es una queja normal sobre un juego, falta contexto y gracia directa.)
+2026-12-10T11:36 https://www.twitch.tv/pokealexvgc/clip/FreezingGiantWeaselDogFace-G75YQrNbGxFVMUI8 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-10T11:37 https://www.twitch.tv/pokealexvgc/clip/TawdryDifferentLemurNerfRedBlaster-u7FeChyYgOxgbkQI descartado: no es bueno (nada, nota 3: Conversación aburrida y sin gracia sobre atrades y policía, falta contexto total.)
