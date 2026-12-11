@@ -2840,3 +2840,9 @@
 2026-12-10T11:35 https://www.twitch.tv/evangelion0/clip/PluckyAbstruseLadiesGivePLZ-6C31-rqwq7chnMR_ descartado: no es bueno (nada, nota 3: Es una queja normal sobre un juego, falta contexto y gracia directa.)
 2026-12-10T11:36 https://www.twitch.tv/pokealexvgc/clip/FreezingGiantWeaselDogFace-G75YQrNbGxFVMUI8 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-10T11:37 https://www.twitch.tv/pokealexvgc/clip/TawdryDifferentLemurNerfRedBlaster-u7FeChyYgOxgbkQI descartado: no es bueno (nada, nota 3: Conversación aburrida y sin gracia sobre atrades y policía, falta contexto total.)
+2026-12-11T04:41 https://www.twitch.tv/illojuan/clip/PeppyPrettiestWalrusPMSTwin-Hniiob_GcevaHzOK descartado: no es bueno (nada, nota 3: Comentario fuera de lugar sin contexto gracioso ni impacto visual para redes.)
+2026-12-11T04:42 https://www.twitch.tv/illojuan/clip/AttractiveEasyOryxRaccAttack-yZoSiYQHFFi-8qIB descartado: no es bueno (nada, nota 3: Opinión subjetiva sin gracia ni contexto visual potente, no sirve para redes.)
+2026-12-11T04:43 https://www.twitch.tv/jimrsng/clip/CoyProtectiveEelSeemsGood-JlFp5L5bT30aVlhl Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-11T04:43 https://www.twitch.tv/revenant/clip/MistyMoistScallionDuDudu-a_4DywKKd4FXDmzX descartado: no es bueno (nada, nota 3: Revenant reacciona a un tráiler de un juego de forma muy genérica.)
+2026-12-11T04:43 https://www.twitch.tv/revenant/clip/OriginalBetterSageBudStar-oXXwbSXB8jgMqLEl descartado: no es bueno (nada, nota 3: El streamer solo comenta un anuncio sin ninguna reaccion destacable ni graciosa.)
+2026-12-11T04:44 https://www.twitch.tv/el_arcade_del_wero/clip/EnergeticAbstruseBasenjiPraiseIt-_n8cwVsM5p22t1Sc Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
