@@ -2886,3 +2886,6 @@
 2026-12-11T23:58 https://www.twitch.tv/nonnisita/clip/NastyResoluteWaffleTBTacoLeft-2gOR7Dp-9snYI3GW Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-12T00:00 https://www.twitch.tv/illojuan/clip/SleepyUgliestGoshawkSSSsss-XuoBZQTVAwh2f2Wm descartado: no es bueno (nada, nota 3: Es IlloJuan comentando los Game Awards sin contexto visual directo de juego.)
 2026-12-12T00:00 https://www.twitch.tv/josedeodo/clip/LightPrettiestChoughCurseLit-AOcYO_E56_RnaJ-a descartado: no es bueno (nada, nota 3: Es una jugada confusa de League of Legends que requiere contexto del juego y no destaca.)
+2026-12-12T00:49 https://www.twitch.tv/josedeodo/clip/TenderAmazingCasette4Head-OjWsahXxv0jaHJXc Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-12T00:49 https://www.twitch.tv/illojuan/clip/UnusualApatheticOrcaTBCheesePull-HJa6Bw-WgVLOzm0Q Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-12T00:50 https://www.twitch.tv/marinaifx/clip/ObliviousMuddyTirePMSTwin-VFB9Mse40dLZhwRC descartado: no es bueno (nada, nota 3: Es una charla casual del stream sin gracia ni contexto suficiente para viralizar.)
