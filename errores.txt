@@ -2935,3 +2935,9 @@
 2026-12-13T06:13 https://www.twitch.tv/feirlygab/clip/SlipperyJazzyDolphinSoBayed-LikVVDJkCgK6BNtw Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-13T06:13 https://www.twitch.tv/rubius/clip/ElatedConsiderateMilkCorgiDerp-Bd-vKfqYrkaR8zaS descartado: no es bueno (nada, nota 3: Es una cinemática del juego con comentarios normales del streamer sin gracia especial.)
 2026-12-13T06:14 https://www.twitch.tv/rubius/clip/PlayfulSteamyAlmondVoHiYo-5DrLgduJhepHN9XY descartado: no es bueno (nada, nota 3: Es Rubius comentando un mod o juego parecido sin gran gracia ni momento impactante real.)
+2026-12-13T10:15 https://www.twitch.tv/ache/clip/FairNicePeafowlYee-bBCmNFdtTLZMpzHe descartado: no es bueno (nada, nota 3: Falta contexto claro y la reaccion es muy floja para enganchar en redes.)
+2026-12-13T10:15 https://www.twitch.tv/jennsanli/clip/KawaiiBillowingOysterGOWSkull-WTvg2sJjA3oCrBkp descartado: no es bueno (nada, nota 3: Es una cinemática larga sin reacción destacable de la streamer.)
+2026-12-13T10:15 https://www.twitch.tv/natymoon/clip/CautiousHorribleKathyPoooound-u1NlttA3YtkPMRyM descartado: no es bueno (nada, nota 2: Contenido ASMR sin relacion con videojuegos ni humor relevante para la comunidad.)
+2026-12-13T10:16 https://www.twitch.tv/auronplay/clip/RealEnergeticGarbageFloof-JhWIELaCXc3qkySm descartado: no es bueno (nada, nota 3: Es una charla normal del streamer contando su mudanza, sin gracia ni accion.)
+2026-12-13T10:16 https://www.twitch.tv/jennsanli/clip/BadBlightedDragonPogChamp-znzSMfmQieIkm68B descartado: no es bueno (nada, nota 2: Es solo la streamer viendo una pelicula durante su directo sin aportar nada reseñable.)
+2026-12-13T10:16 https://www.twitch.tv/ache/clip/ClearSlickPartridgeKeepo-oTvviY4A1_5UTsvr descartado: no es bueno (nada, nota 3: Clip plano de gameplay sin ninguna reaccion destacable o momento especialmente gracioso.)
