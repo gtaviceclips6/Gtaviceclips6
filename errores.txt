@@ -2961,3 +2961,7 @@
 2026-12-13T22:07 https://www.twitch.tv/gorilon/clip/CrispySmokyWoodpeckerCurseLit-FX7il9PMMuYkLkKz Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-13T22:07 https://www.twitch.tv/vegetta777/clip/AlluringImpartialReubenSuperVinlin-JYdi2c4sh0BfvfO0 descartado: no es bueno (nada, nota 2: Es solo el streamer charlando en los menús, no pasa nada relevante ni divertido.)
 2026-12-13T22:08 https://www.twitch.tv/rubius/clip/AuspiciousShortPepperCorgiDerp-284kaEOtSoRzIWMJ descartado: no es bueno (nada, nota 3: Es solo Rubius quejándose de su puntería con mando jugando sin más.)
+2026-12-14T02:14 https://www.twitch.tv/facuuparejas/clip/HyperTsundereMallardCoolCat-oASx4ql_J070d1M2 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-14T02:15 https://www.twitch.tv/facuuparejas/clip/EvilLuckySnailResidentSleeper-HfzAw7XTY3-BhHDp Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-14T02:15 https://www.twitch.tv/cahos_gaming/clip/BoldAdorableChoughShadyLulu-ogB7MO8MB5G9CGHl descartado: no es bueno (nada, nota 3: Es solo el streamer quejándose mirando menús, falta contexto y gracia real.)
+2026-12-14T02:16 https://www.twitch.tv/cristinini/clip/SweetMoldyEelPMSTwin-WnXEOSLEgHkqxFHt descartado: no es bueno (nada, nota 3: Conversacion normal de gameplay sin ningun fail gordo o momento especialmente gracioso.)
