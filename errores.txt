@@ -2985,3 +2985,9 @@
 2026-12-14T14:42 https://www.twitch.tv/alvarostorm/clip/ArtsyFamousMartenPoooound-u5PV7Asujvrmk60A Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-14T14:42 https://www.twitch.tv/vegetta777/clip/ElegantStylishJellyfishMrDestructoid-1C7mpXNUZErjJzmq descartado: no es bueno (nada, nota 3: Es un clip donde confunde el juego con Far Cry 5 y no pasa nada gracioso.)
 2026-12-14T14:43 https://www.twitch.tv/auronplay/clip/TransparentClearTroutAMPTropPunch-xACI2pVrtxkLF1oY descartado: no es bueno (nada, nota 3: Es solo charla sobre su mudanza y vicios, sin jugabilidad ni gracia real.)
+2026-12-15T04:03 https://www.twitch.tv/zeling/clip/SoftHonestMageBudStar-Rh9bODhli46UBUpH descartado: no es bueno (nada, nota 3: No ocurre nada relevante ni gracioso, solo es un gameplay normal de World of Warcraft.)
+2026-12-15T04:04 https://www.twitch.tv/caresapo/clip/ElegantInventiveAnteaterNotATK-JM1KmgMo5wiFBsis Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-15T04:05 https://www.twitch.tv/jennsanli/clip/CarefulBlightedSangNomNom-kFlcl9N9xTyU8u0p Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-15T04:05 https://www.twitch.tv/grenheir/clip/DarlingVivaciousLeopardFunRun-a5sqsN4TOR9DuIuk descartado: no es bueno (nada, nota 3: Comentario absurdo sin gracia real ni contexto visual potente para redes.)
+2026-12-15T04:06 https://www.twitch.tv/mictia00/clip/LuckyFamousHummingbirdAMPEnergyCherry-llYbIFTUX8wG5sLU Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-15T04:07 https://www.twitch.tv/amir19k/clip/YummySuspiciousMangoBrainSlug-d6KP7QA0x-Ntsh-F Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
