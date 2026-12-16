@@ -3053,3 +3053,6 @@
 2026-12-16T17:48 https://www.twitch.tv/vegetta777/clip/ZealousBeautifulBadgerKevinTurtle-_qEj5ZHCv48KaZVI descartado: no es bueno (nada, nota 3: Es solo charla normal de un streamer mirando el mapa, sin gracia ni acción.)
 2026-12-16T17:48 https://www.twitch.tv/vegetta777/clip/HotObeseRedpandaPicoMause-QtXjB_AvfBuJng2D descartado: no es bueno (nada, nota 3: Es una cinemática del juego sin reacción destacable del streamer.)
 2026-12-16T17:48 https://www.twitch.tv/illojuan/clip/BreakableEnthusiasticPoxBCouch-oBVjii2hd0Rt9dkR descartado: no es bueno (nada, nota 3: Es solo IlloJuan hablando de su partida y stats sin ninguna reacción especial ni gag.)
+2026-12-16T18:19 https://www.twitch.tv/rickyedit/clip/TrustworthySparklingGarlicBleedPurple-3caJdUqgkfbyLQgr Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-16T18:19 https://www.twitch.tv/rickyedit/clip/AnnoyingGeniusChinchillaLitFam-3KWlrTvLbtoBkMaw descartado: no es bueno (nada, nota 3: Requiere demasiado contexto sobre la foto editada y no resulta gracioso por sí solo.)
+2026-12-16T18:20 https://www.twitch.tv/knekro/clip/TawdryBadCocoaWOOP-PnIxZNZq_cTFf9Aa descartado: no es bueno (nada, nota 3: Es una pantalla de carga o cinemática sin reacción ni acción destacable.)
