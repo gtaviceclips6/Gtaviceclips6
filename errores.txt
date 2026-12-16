@@ -3010,3 +3010,6 @@
 2026-12-15T12:14 https://www.twitch.tv/pacodelmazo/clip/GleamingPlumpEmuYee-2zKcWZd6sU99RK6w Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-15T12:14 https://www.twitch.tv/agustinitita/clip/MildQuaintSnakeRickroll-aJz-3qZ57vgR2NKB descartado: demasiado corto (5 s)
 2026-12-15T12:15 https://www.twitch.tv/brandmach_/clip/TacitExquisiteTomatoTF2John-5oGtMkhFzT3qdMJd Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-16T03:09 https://www.twitch.tv/mictia00/clip/TriangularFastJaguarYouWHY-RwRhPUmECAzhOWu0 descartado: no es bueno (nada, nota 3: Es solo un saludo a un seguidor, falta contexto y gracia general.)
+2026-12-16T03:10 https://www.twitch.tv/elxokas/clip/VivaciousFlaccidOtterPeteZaroll-1q0TrIctx-OmswQW descartado: no es bueno (nada, nota 3: Es una partida normal de WoW con jerga interna sin gracia fuera de contexto.)
+2026-12-16T03:11 https://www.twitch.tv/crystalmolly/clip/KindTawdryOstrichNerfRedBlaster-FhpNdPtwjI-nAGv4 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
