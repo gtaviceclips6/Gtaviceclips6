@@ -3072,3 +3072,6 @@
 2026-12-17T00:26 https://www.twitch.tv/illojuan/clip/ModernRelentlessMomChocolateRain-sJZZRX356RwyZTDZ Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-17T00:26 https://www.twitch.tv/agbin3r/clip/EnticingFlaccidFlyNomNom-7K8bgHrcuyF7Ym-q descartado: no es bueno (nada, nota 3: Es solo charla de streamer quejándose sin contexto claro ni gracia.)
 2026-12-17T00:27 https://www.twitch.tv/auronplay/clip/CourteousHelpfulLatteCharlieBitMe-wMLTFC1bYSYKHbxZ descartado: no es bueno (nada, nota 3: Es solo el mapa y una charla normal de historia sin ningún momento gracioso o impactante.)
+2026-12-17T00:34 https://www.twitch.tv/elxokas/clip/CalmCautiousFriseeLeeroyJenkins-LvLmsX7rxu7PP-VV descartado: no es bueno (nada, nota 3: Es una explicacion tecnica de raid en el WoW que no resulta graciosa sin contexto.)
+2026-12-17T00:35 https://www.twitch.tv/vegetta777/clip/LuckySingleDotterelDerp-t9tvrBBIISJg5JvL descartado: no es bueno (nada, nota 3: Es solo Vegetta comentando su construcción en Minecraft sin ningún momento especialmente gracioso o impactante.)
+2026-12-17T00:35 https://www.twitch.tv/auronplay/clip/LovelyBlazingAntelopeTBCheesePull-l2ZyrgRQ_o0Z1SMh Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
