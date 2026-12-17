@@ -3109,3 +3109,9 @@
 2026-12-17T14:38 https://www.twitch.tv/bystaxx/clip/CuriousExuberantTortoiseCorgiDerp-h-aw5kklvSXuFioc descartado: no es bueno (nada, nota 3: Es una jugada normal de Counter-Strike comentando sin gracia especial para redes.)
 2026-12-17T14:38 https://www.twitch.tv/miguelillo_rl/clip/EagerFlaccidRhinocerosRalpherZ-34qqpOwwp-GIoMf_ Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-17T14:39 https://www.twitch.tv/bystaxx/clip/GoldenAltruisticBasenjiKappaClaus-LRrziH6cbzr2BvmT Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-17T19:19 https://www.twitch.tv/tozeo/clip/EndearingInterestingMonitorKAPOW-QEg_l6Zb6s1sdwBc descartado: no es bueno (nada, nota 3: Es una jugada normal de Fortnite sin gracia especial ni momento viral para TikTok.)
+2026-12-17T19:20 https://www.twitch.tv/illojuan/clip/OddEnticingChamoisMikeHogu-Nd5WSDSTDGFX8Wj- Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-17T19:21 https://www.twitch.tv/peereira7/clip/GeniusAgreeableKimchiPanicBasket-4YIazCXxu9pkZxYb Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-17T19:22 https://www.twitch.tv/carola/clip/BetterEnchantingBeefSoBayed-k72ogeympsrQvuOe descartado: no es bueno (nada, nota 3: Falta contexto y es solo gameplay convencional de Minecraft sin reacción destacable.)
+2026-12-17T19:26 https://www.twitch.tv/peereira7/clip/ElegantAltruisticWaspEleGiggle--b-4Vnk17dBfV19g Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-17T19:27 https://www.twitch.tv/illojuan/clip/BoringPluckyPresidentDatSheffy-gW4SjH16Jx18xKIR Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
