@@ -3150,3 +3150,5 @@
 2026-12-18T00:52 https://www.twitch.tv/esvandal/clip/ProudPowerfulMonkeyDxCat-SfdBxcc_VSsCxycD descartado: no es bueno (nada, nota 3: Es solo un streamer picando arena en bucle cantando sin gracia.)
 2026-12-18T00:52 https://www.twitch.tv/vegetta777/clip/TenaciousLovelyStarlingTinyFace-taZPl4r3z5Muq60y descartado: no es bueno (nada, nota 2: Es solo un menú de personalización de coches, no pasa nada relevante ni divertido.)
 2026-12-18T00:52 https://www.twitch.tv/vegetta777/clip/AgileImpossibleBulgogiAsianGlow-MKAcdzEqmfcBd-AY descartado: no es bueno (nada, nota 3: Es solo Vegetta usando un cajero automático sin que pase nada relevante ni gracioso.)
+2026-12-18T02:42 https://www.twitch.tv/facuuparejas/clip/ColorfulIcyBorkFloof-sDwOFhvMHbhxqWbh descartado: no es bueno (nada, nota 3: Comentario sin gracia y falta de contexto general para el espectador.)
+2026-12-18T02:43 https://www.twitch.tv/elmariana/clip/FastBlitheChowderTakeNRG-vm74sVNyKSJnp0Ss descartado: no es bueno (nada, nota 3: Es solo el streamer viendo un TikTok y comentando sin gracia especial.)
