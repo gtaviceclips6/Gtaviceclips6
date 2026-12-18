@@ -3193,3 +3193,6 @@
 2026-12-18T22:15 https://www.twitch.tv/vegetta777/clip/CrazyStrangeCrabPMSTwin-K-bLsNvkABtGjS7C descartado: no es bueno (nada, nota 3: Es una charla aburrida sobre la retirada y jugar a Minecraft sin ningun punto gracioso ni visualmente impactante.)
 2026-12-18T22:15 https://www.twitch.tv/auronplay/clip/FlirtyEmpathicManateePeteZaroll-T9u2ABus8nhKhvg5 descartado: no es bueno (nada, nota 3: Conversación random sin contexto ni gracia visual para redes.)
 2026-12-18T22:16 https://www.twitch.tv/llunaclark/clip/RenownedRefinedEelRlyTho-8vH2j4m5oYKBJGu2 descartado: no es bueno (nada, nota 3: Es una charla normal explicando planes de teatro, sin gracia ni accion.)
+2026-12-18T23:03 https://www.twitch.tv/illojuan/clip/UgliestCallousCurlewBigBrother-Gc6FrJsq1DswdiI4 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-18T23:05 https://www.twitch.tv/illojuan/clip/GiantSmilingWaspMikeHogu-CYFXwMAXX7f9Kkqr Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-18T23:06 https://www.twitch.tv/llunaclark/clip/DirtyAlertFloofLitFam-I9b67_Gdf6MiFFlO descartado: no es bueno (nada, nota 3: Conversación informal sin humor ni acción destacable que funcione fuera del directo.)
