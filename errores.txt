@@ -3164,3 +3164,9 @@
 2026-12-18T10:00 https://www.twitch.tv/vegetta777/clip/AmorphousHilariousOpossumDansGame-JrY-aGxZ2hRsZs5_ descartado: no es bueno (nada, nota 3: Vegetta jugando al billar sin que ocurra nada especialmente divertido o destacable.)
 2026-12-18T10:01 https://www.twitch.tv/vegetta777/clip/VastWrongDogWOOP-RnNKLtampbFW6-Xk descartado: no es bueno (nada, nota 3: Es una partida de billar normal y corriente sin ninguna reacción destacable.)
 2026-12-18T10:03 https://www.twitch.tv/auronplay/clip/ManlyGrotesqueSwanRuleFive-f7vvsE-oRUhD5WHM descartado: no es bueno (gracioso, nota 6: Auron se viene arriba peleando y termina totalmente descolocado y en bucle)
+2026-12-18T14:21 https://www.twitch.tv/skain/clip/RealZealousApeBudStar-Gl0NzkLBjqrIAKaF Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-18T14:21 https://www.twitch.tv/zeling/clip/OpenAdventurousSquirrelHassanChop-FvHP3UY5dQojrVGl descartado: no es bueno (nada, nota 3: Es una charla normal debatiendo con el chat sin gracia ni contexto suficiente.)
+2026-12-18T14:22 https://www.twitch.tv/bystaxx/clip/ScrumptiousWonderfulMochaPeoplesChamp-7KbQ110-BZ26Qk01 descartado: no es bueno (nada, nota 3: Es una jugada normal de Counter-Strike sin ninguna reacción exagerada o momento cómico destacable.)
+2026-12-18T14:23 https://www.twitch.tv/bystaxx/clip/AmazonianExquisiteSmoothieThunBeast-aN0hFrC8KCwnwMLT Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-18T14:23 https://www.twitch.tv/zeling/clip/CallousLuckyShallotSSSsss-0ILkqQ7sxXZus8l0 descartado: no es bueno (nada, nota 3: Charla de cotilleo sin gracia ni contexto suficiente de juego.)
+2026-12-18T14:25 https://www.twitch.tv/auronplay/clip/MagnificentImportantElkBudBlast-Q0BZrHNQmOGDDIiT Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
