@@ -3184,3 +3184,12 @@
 2026-12-18T19:21 https://www.twitch.tv/peereira7/clip/TardySplendidBearOneHand-LVhRlwPRjm8oFBNf Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-18T19:22 https://www.twitch.tv/illojuan/clip/AttractiveGleamingLardBatChest-kNbiWXfjHs2ZZyGu Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-18T19:22 https://www.twitch.tv/auronplay/clip/AgreeableRespectfulPepperoniCharlietheUnicorn-iIigLEcWDDKrMTxo descartado: no es bueno (nada, nota 3: Es una charla contando una anécdota y enseñando una foto que no se ve claramente.)
+2026-12-18T22:12 https://www.twitch.tv/crystalmolly/clip/TastyWildDunlinSuperVinlin-vnkPqPJmu1nBWza- descartado: no es bueno (nada, nota 3: Conversacion demasiado rara y bizarra sin contexto claro ni humor universal.)
+2026-12-18T22:13 https://www.twitch.tv/crystalmolly/clip/GorgeousBlightedSowTinyFace-zaIpCG2H93SA-ihY descartado: no es bueno (nada, nota 3: Es un fragmento de una fiesta de cumpleaños sin contexto ni gracia especial para redes.)
+2026-12-18T22:13 https://www.twitch.tv/illojuan/clip/SpeedyConcernedStaplePicoMause-7Qyd6Tgl6A7XeW5- Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-18T22:14 https://www.twitch.tv/illojuan/clip/DepressedAffluentLaptopAMPTropPunch-43_EBIXoqkEMO2Ch descartado: demasiado corto (5 s)
+2026-12-18T22:14 https://www.twitch.tv/illojuan/clip/ApatheticStrangeGarlicSuperVinlin-V5Hws6GAfuk975jA descartado: demasiado corto (6 s)
+2026-12-18T22:14 https://www.twitch.tv/illojuan/clip/EphemeralShyTomatoArgieB8-wqI0C0vIzJdvQt6s descartado: demasiado corto (8 s)
+2026-12-18T22:15 https://www.twitch.tv/vegetta777/clip/CrazyStrangeCrabPMSTwin-K-bLsNvkABtGjS7C descartado: no es bueno (nada, nota 3: Es una charla aburrida sobre la retirada y jugar a Minecraft sin ningun punto gracioso ni visualmente impactante.)
+2026-12-18T22:15 https://www.twitch.tv/auronplay/clip/FlirtyEmpathicManateePeteZaroll-T9u2ABus8nhKhvg5 descartado: no es bueno (nada, nota 3: Conversación random sin contexto ni gracia visual para redes.)
+2026-12-18T22:16 https://www.twitch.tv/llunaclark/clip/RenownedRefinedEelRlyTho-8vH2j4m5oYKBJGu2 descartado: no es bueno (nada, nota 3: Es una charla normal explicando planes de teatro, sin gracia ni accion.)
