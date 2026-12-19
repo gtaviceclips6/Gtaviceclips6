@@ -3229,3 +3229,8 @@
 2026-12-19T12:34 https://www.twitch.tv/maximocuevas/clip/AuspiciousSpotlessGnatRuleFive-YWF-yKKD5LBOHlYb Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-19T12:35 https://www.twitch.tv/cacho01/clip/AggressiveMotionlessNightingaleVoHiYo-fp3Tv1f3cYhopsNN descartado: no es bueno (nada, nota 3: Conversación aburrida y situación sin gracia ni relevancia para viralizar.)
 2026-12-19T12:35 https://www.twitch.tv/rubius/clip/PricklyRoundPieShadyLulu-dki0K_06hpf3coEB descartado: no es bueno (nada, nota 3: Es un momento de lectura de texto y movil sin gracia especial ni accion destacable.)
+2026-12-19T13:34 https://www.twitch.tv/shainny_/clip/BlightedModernHeronPhilosoraptor-G017pJb9MDTEqu-i descartado: no es bueno (nada, nota 3: Charla informal haciendo ejercicio sin ninguna situación cómica o relevante para redes.)
+2026-12-19T13:35 https://www.twitch.tv/shainny_/clip/UgliestHelpfulConsoleEleGiggle-Ta6HXEULa-G4emny descartado: no es bueno (nada, nota 3: Es solo una streamer agradeciendo subs, no tiene gracia ni es una escena del juego.)
+2026-12-19T13:42 https://www.twitch.tv/illojuan/clip/SourSuspiciousWombatLeeroyJenkins-NLbHJVwIvZXux42X ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-12-19T13:42 https://www.twitch.tv/illojuan/clip/LachrymoseAttractiveDugongChefFrank-gip2iNoTA7GOt6gl descartado: no es bueno (nada, nota 3: Comentario genérico de IlloJuan sobre el mundo abierto, sin ninguna reacción destacable ni momento viral.)
+2026-12-19T13:43 https://www.twitch.tv/llunaclark/clip/PreciousSoftJaguarChocolateRain-nK6NQsHPqhCNUPnW descartado: no es bueno (nada, nota 3: Es solo charla de la streamer sobre sus vecinos sin gracia ni contexto suficiente.)
