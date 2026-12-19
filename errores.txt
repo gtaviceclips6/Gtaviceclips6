@@ -3196,3 +3196,6 @@
 2026-12-18T23:03 https://www.twitch.tv/illojuan/clip/UgliestCallousCurlewBigBrother-Gc6FrJsq1DswdiI4 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-18T23:05 https://www.twitch.tv/illojuan/clip/GiantSmilingWaspMikeHogu-CYFXwMAXX7f9Kkqr Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-18T23:06 https://www.twitch.tv/llunaclark/clip/DirtyAlertFloofLitFam-I9b67_Gdf6MiFFlO descartado: no es bueno (nada, nota 3: Conversación informal sin humor ni acción destacable que funcione fuera del directo.)
+2026-12-19T02:35 https://www.twitch.tv/staryuuki/clip/FunYummyDinosaurAMPEnergyCherry-rHdUPpBSDcU-UgDe descartado: no es bueno (nada, nota 2: Es solo la streamer despidiendo el directo de manera normal sin nada gracioso ni impactante.)
+2026-12-19T02:35 https://www.twitch.tv/staryuuki/clip/WimpyRealDillMikeHogu--jHk-xwUSU6JVJxw descartado: no es bueno (nada, nota 3: Es solo charla de la streamer contando su día sin un remate gracioso claro.)
+2026-12-19T02:36 https://www.twitch.tv/tvander/clip/FastEndearingDragonChefFrank-J5wm17kIviS1wn79 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
