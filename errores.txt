@@ -3313,3 +3313,7 @@
 2026-12-20T19:35 https://www.twitch.tv/vegetta777/clip/SneakyCrispyInternOneHand-K-6ekyibHUBt_lWn Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-20T19:35 https://www.twitch.tv/illojuan/clip/StylishJazzyGrassNerfRedBlaster-aFzv4HJPJAma2HGU descartado: no es bueno (nada, nota 3: Es solo IlloJuan leyendo un mensaje y comentando que se tiene que ir.)
 2026-12-20T19:36 https://www.twitch.tv/vegetta777/clip/MoldyResoluteGrassKlappa-giU1GXRw0m3DEscC Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T22:45 https://www.twitch.tv/araneaelol/clip/PowerfulPiercingAxeTTours-xUX7Z-e4SOvnmiIG Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T22:46 https://www.twitch.tv/conterstine/clip/DarlingRockyBatOMGScoots-OAwn83LNX3Mvye39 descartado: no es bueno (nada, nota 3: Es solo un streamer puntuando construcciones de amigos en Minecraft sin contexto fuerte.)
+2026-12-20T22:46 https://www.twitch.tv/tvander/clip/FuriousGrossChickenKappaPride-5zhQxbSrycqKHsXW descartado: no es bueno (nada, nota 3: Conversacion cotidiana de viaje sin contexto humoristico potente ni accion destacable.)
+2026-12-20T22:47 https://www.twitch.tv/miguelillo_rl/clip/HonestFaintGiraffeDoritosChip-qKyoctdbmWtljO6M Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
