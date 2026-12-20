@@ -3266,3 +3266,7 @@
 2026-12-20T00:06 https://www.twitch.tv/titochapee/clip/CuriousFunMartenTooSpicy-hJ4wUo0Z306BJ3y5 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-20T00:12 https://www.twitch.tv/sesuko/clip/CharmingKitschyLardHeyGuys-3FYNHbJCEOYR-nIH ('Connection aborted.', TimeoutError('The write operation timed out'))
 2026-12-20T00:12 https://www.twitch.tv/vegetta777/clip/AmericanPrettySrirachaTebowing-oqmWUN6WGuRXpn8G descartado: no es bueno (nada, nota 3: Es solo vegetta mirando el mapa y leyendo misiones, no pasa nada interesante.)
+2026-12-20T01:25 https://www.twitch.tv/omegansio/clip/ExuberantUninterestedPepperTriHard-1Z8U4Y1auWgNBE4G Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T01:26 https://www.twitch.tv/baptistao/clip/BovineClearWrenFloof-KjMbu3hq0HqTYsKp Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T01:27 https://www.twitch.tv/caresapo/clip/OutstandingRefinedBatDatSheffy-AByCYeD2VGHtsUAE descartado: no es bueno (nada, nota 3: Falta contexto claro y la charla del streamer no resulta graciosa sin más.)
+2026-12-20T01:27 https://www.twitch.tv/jennsanli/clip/MoistHilariousRingSuperVinlin-id9c1abEvtrCpKY7 descartado: no es bueno (nada, nota 3: Es solo una streamer tocando la guitarra sin ninguna reaccion graciosa ni momento destacable.)
