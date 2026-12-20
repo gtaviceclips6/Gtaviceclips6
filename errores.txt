@@ -3270,3 +3270,13 @@
 2026-12-20T01:26 https://www.twitch.tv/baptistao/clip/BovineClearWrenFloof-KjMbu3hq0HqTYsKp Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-20T01:27 https://www.twitch.tv/caresapo/clip/OutstandingRefinedBatDatSheffy-AByCYeD2VGHtsUAE descartado: no es bueno (nada, nota 3: Falta contexto claro y la charla del streamer no resulta graciosa sin más.)
 2026-12-20T01:27 https://www.twitch.tv/jennsanli/clip/MoistHilariousRingSuperVinlin-id9c1abEvtrCpKY7 descartado: no es bueno (nada, nota 3: Es solo una streamer tocando la guitarra sin ninguna reaccion graciosa ni momento destacable.)
+2026-12-20T05:16 https://www.twitch.tv/roier/clip/PricklyLittleAntelopeHumbleLife-QcDtgD6LlB6m4bfm descartado: no es bueno (nada, nota 3: Falta contexto claro y el chiste interno no resulta gracioso sin ver la situacion completa.)
+2026-12-20T05:16 https://www.twitch.tv/illojuan/clip/RespectfulDullFinchRickroll-_3YCsXj-ex7OowYX descartado: demasiado corto (5 s)
+2026-12-20T05:16 https://www.twitch.tv/illojuan/clip/TenderRamshackleGaurPastaThat-1a2dpoLgB6GIYPx3 descartado: no es bueno (nada, nota 3: IlloJuan comenta una jugada sin gracia especial ni momento viral destacado.)
+2026-12-20T05:16 https://www.twitch.tv/illojuan/clip/AgreeablePiercingBobaYouWHY-e57_c4uMB0ERoU-q descartado: demasiado corto (5 s)
+2026-12-20T05:17 https://www.twitch.tv/vickypalami/clip/GlutenFreeGentlePuffinCeilingCat-ssdcMU9XVy0ZYahs descartado: no es bueno (nada, nota 3: Conversación random sobre cartas y amarres en Minecraft sin gracia destacable.)
+2026-12-20T05:17 https://www.twitch.tv/vickypalami/clip/ColdGenerousTruffleYouDontSay-m5XGg_3-iXK8GUJ0 descartado: no es bueno (nada, nota 3: Es solo una jugadora construyendo y comentando normal en Minecraft sin gracia especial.)
+2026-12-20T05:18 https://www.twitch.tv/cristinini/clip/TenderIcyOwlUWot-Ed4i8mAlHGse6cE5 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T05:18 https://www.twitch.tv/cristinini/clip/PoisedPolishedTaroSaltBae-fTkntbev0q2pRN3u Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T05:20 https://www.twitch.tv/keyboyzzz/clip/VictoriousLivelyWaterFutureMan-fxRIU66mIw7FFKiN descartado: no es bueno (nada, nota 3: Comentario fuera de tono y situación sin gracia real para redes.)
+2026-12-20T05:20 https://www.twitch.tv/caresapo/clip/AffluentGlutenFreeSkirretRalpherZ-Gi50nezDqQmt1Cot descartado: no es bueno (nada, nota 3: Comentario fuera de tono y bromas sobre el físico que pueden penalizar en redes.)
