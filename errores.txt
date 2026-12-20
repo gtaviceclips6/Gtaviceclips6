@@ -3294,3 +3294,9 @@
 2026-12-20T13:46 https://www.twitch.tv/l3tcraft/clip/DarlingStormyPelicanImGlitch-ylQVC7Jkn9T0OPib descartado: no es bueno (nada, nota 3: Es una partida de Minecraft multijugador caótica con TNT sin gracia destacable.)
 2026-12-20T13:46 https://www.twitch.tv/illojuan/clip/MoistBitterHareTwitchRPG-AeFfg86RGEiJuRmM descartado: no es bueno (nada, nota 3: Comentario sin gracia sobre un emote, falta contexto y no pasa nada relevante.)
 2026-12-20T13:47 https://www.twitch.tv/gonsabellla/clip/OpenCarefulSandpiperCopyThis-SX-ig6abXgTOJrgp descartado: no es bueno (nada, nota 3: Es charla normal de stream sin gracia ni contexto suficiente para TikTok.)
+2026-12-20T18:48 https://www.twitch.tv/agustin51/clip/ShyOnerousCocoaPMSTwin-7CEovYnhtKL03kJz Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T18:48 https://www.twitch.tv/agustin51/clip/HappyAdorableMangetoutTheThing-X6BuHocxra7QktM0 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T18:49 https://www.twitch.tv/peereira7/clip/InquisitiveAdorableStaplePMSTwin-7VGMUfkF-P4qzq9q Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T18:50 https://www.twitch.tv/knekro/clip/StrongFrailFriesKappaRoss-T7YOtlIMQo5z-hBv Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T18:51 https://www.twitch.tv/peereira7/clip/ExcitedHedonisticTarsierMcaT-Ba4VoRT2jwe7ZWsc descartado: no es bueno (nada, nota 4: Conversación fuera de contexto y demasiado polémica para arriesgarse en redes sociales.)
+2026-12-20T18:51 https://www.twitch.tv/knekro/clip/RelatedDifficultOxBabyRage-LtqdZWR9yPV0ggw0 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
