@@ -3255,3 +3255,14 @@
 2026-12-19T21:42 https://www.twitch.tv/vegetta777/clip/InexpensiveMuddyDragonfruitYouDontSay-ItHZXEzttAUhDlDd descartado: no es bueno (nada, nota 3: Vegetta comentando skins y menús de un juego sin gracia ni acción destacable.)
 2026-12-19T21:44 https://www.twitch.tv/peereira7/clip/DoubtfulCarelessDootPraiseIt-szCrk--4z3utQePO Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-19T21:44 https://www.twitch.tv/elcalvolol/clip/DirtyVenomousCheetahDBstyle-PoUAP5TIoe2j3OB0 descartado: no es bueno (nada, nota 3: Es solo charla normal en el metro sin ninguna gracia ni situacion especial.)
+2026-12-19T23:59 https://www.twitch.tv/tvander/clip/SpunkyAwkwardLouseJebaited-dcHLxEnKlyetcsmK descartado: no es bueno (nada, nota 3: Es una charla de streamers sin contexto suficiente ni gracia explosiva para TikTok.)
+2026-12-20T00:00 https://www.twitch.tv/tvander/clip/SpunkyAnimatedScorpionTebowing-bvI8xuvhq3kA2ZjH Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T00:01 https://www.twitch.tv/illojuan/clip/AbnegateCogentLarkKAPOW-HNH6M-Ev1PrvAecq Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T00:03 https://www.twitch.tv/elcalvolol/clip/TangentialAgitatedKeyboardImGlitch-ftqa0svUHKn3R3RB Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T00:03 https://www.twitch.tv/illojuan/clip/RoundFilthyPizzaYouWHY-vLdrYIVGSfBiSUUm descartado: no es bueno (nada, nota 3: Conducir una camioneta sin que pase nada relevante ni gracioso.)
+2026-12-20T00:04 https://www.twitch.tv/elcalvolol/clip/KawaiiMoralCardAliens-ql9mNm4eaQRfR6WL Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T00:05 https://www.twitch.tv/titochapee/clip/BitterQuaintTitanStoneLightning-03guhotlTEoGtx_O descartado: no es bueno (nada, nota 3: Conversacion confusa en videollamada sin gracia ni contexto claro.)
+2026-12-20T00:05 https://www.twitch.tv/illojuan/clip/BrightBoredCormorantMcaT-a9PVi6MTm5WLULGk descartado: no es bueno (nada, nota 3: Es solo IlloJuan leyendo texto del juego sin reacción graciosa ni escena espectacular.)
+2026-12-20T00:06 https://www.twitch.tv/titochapee/clip/CuriousFunMartenTooSpicy-hJ4wUo0Z306BJ3y5 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-20T00:12 https://www.twitch.tv/sesuko/clip/CharmingKitschyLardHeyGuys-3FYNHbJCEOYR-nIH ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-12-20T00:12 https://www.twitch.tv/vegetta777/clip/AmericanPrettySrirachaTebowing-oqmWUN6WGuRXpn8G descartado: no es bueno (nada, nota 3: Es solo vegetta mirando el mapa y leyendo misiones, no pasa nada interesante.)
