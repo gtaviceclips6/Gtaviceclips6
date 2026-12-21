@@ -3354,3 +3354,9 @@
 2026-12-21T10:55 https://www.twitch.tv/illojuan/clip/EmpathicEnjoyableAntelopeHoneyBadger-VVTEHkdrUNqM5fh0 descartado: no es bueno (nada, nota 3: Es solo una transaccion normal del juego sin ninguna reaccion destacable ni gracia.)
 2026-12-21T10:55 https://www.twitch.tv/illojuan/clip/DeterminedCharmingBananaKevinTurtle-nLLNKPAa96cpbfRK descartado: no es bueno (nada, nota 3: Es solo IlloJuan hablando de donaciones y reflexionando, sin gracia ni accion.)
 2026-12-21T10:56 https://www.twitch.tv/illojuan/clip/NaiveAggressiveLemurTriHard-8ud_uWF69nPKlv2Q descartado: no es bueno (nada, nota 3: Es solo IlloJuan loteando y hablando solo sin ninguna situacion graciosa ni relevante.)
+2026-12-21T17:12 https://www.twitch.tv/peereira7/clip/TastyPlumpChowderJonCarnage-Cu2Fuftz-3wwxPXn descartado: no es bueno (nada, nota 2: Comentarios inadecuados sobre contenido sexual y lenguaje vulgar que incumplen las normas de moderación.)
+2026-12-21T17:12 https://www.twitch.tv/zeling/clip/SuperAntsyBaguetteSpicyBoy-u4ZIdLeG2YrrGUmd descartado: no es bueno (nada, nota 3: Es una charla sin gracia ni contexto suficiente sobre una moneda.)
+2026-12-21T17:13 https://www.twitch.tv/skain/clip/BashfulFrozenFoxNerfBlueBlaster-dbvkyOwtu5JS83pX descartado: no es bueno (nada, nota 3: Es solo charla explicando una situacion de Minecraft sin gracia ni contexto visual fuerte.)
+2026-12-21T17:16 https://www.twitch.tv/zeling/clip/FrailFrailFriesSmoocherZ-p_gGHMr__tK-j5xq descartado: los virales solo pasan si la IA los ve graciosos (la IA no responde)
+2026-12-21T17:18 https://www.twitch.tv/peereira7/clip/ExcitedThoughtfulDoveJKanStyle-MaL9EmP5SPD-I6K- Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-21T17:19 https://www.twitch.tv/cacho01/clip/ThankfulGracefulSalmonKippa-p3-3AhVbVKQlsm0u Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
