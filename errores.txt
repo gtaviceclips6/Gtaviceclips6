@@ -3332,3 +3332,9 @@
 2026-12-21T00:40 https://www.twitch.tv/vegetta777/clip/DrabCrackyCheddarSpicyBoy-KFnFJnnu3DGXm4pb descartado: no es bueno (nada, nota 3: Es un fragmento de gameplay aburrido sin gracia ni momentos visualmente impactantes.)
 2026-12-21T00:41 https://www.twitch.tv/illojuan/clip/TawdrySteamyBurritoDendiFace-oSWQ1W0M4kv8AviZ Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-21T00:43 https://www.twitch.tv/rubius/clip/SourFaintPancakeLitty-PnfIxTTwm2mZ8cJW descartado: no es bueno (nada, nota 4: Es solo Rubius probando cortes de pelo en el menú sin ninguna reacción muy loca.)
+2026-12-21T02:35 https://www.twitch.tv/tvander/clip/EnchantingSmellyBarracudaNotATK-7LZ2dnZk2pVS275W descartado: no es bueno (nada, nota 3: Es solo un vuelo normal con elytras en Minecraft sin ninguna gracia especial.)
+2026-12-21T02:36 https://www.twitch.tv/nissaxter/clip/NaiveEnjoyableUdonCmonBruh-PRMVtoFKIw-GEnO6 descartado: no es bueno (nada, nota 3: Es una charla larga reaccionando a un torneo sin gracia clara ni contexto general.)
+2026-12-21T02:39 https://www.twitch.tv/cristinini/clip/BovineSeductiveOwlGOWSkull-p9jtkqQRJPd0fFHY Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-21T02:39 https://www.twitch.tv/tvander/clip/PeacefulOnerousCatWOOP-56J1gtguJTisuJ6_ descartado: no es bueno (nada, nota 3: Es una charla nostálgica sobre un youtuber sin momentos realmente graciosos o impactantes.)
+2026-12-21T02:40 https://www.twitch.tv/auronplay/clip/PricklyMoldyArtichokeDancingBanana-LbGgbRs0woQuKg_Y descartado: no es bueno (nada, nota 3: Es solo una charla normal jugando sin ninguna situación graciosa o relevante.)
+2026-12-21T02:40 https://www.twitch.tv/zeling/clip/BigBraveHummingbirdYouWHY-X96rg_bwBm19Hbqm descartado: no es bueno (nada, nota 3: Es una charla normal de Minecraft sin ninguna situación graciosa o relevante.)
