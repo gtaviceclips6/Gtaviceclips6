@@ -3439,3 +3439,7 @@
 2026-12-22T19:43 https://www.twitch.tv/rubius/clip/TentativeFinePepperoniVoteYea-AbWRE5iFDul0nOGU descartado: no es bueno (nada, nota 3: Rubius solo comenta una escena del juego sin reacción destacable ni nada gracioso.)
 2026-12-22T19:45 https://www.twitch.tv/vegetta777/clip/ProductiveSnappyButterflyFunRun-LSY2LKmSRRYiIEzJ Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-22T19:45 https://www.twitch.tv/auronplay/clip/ArtsyHonorableFiddleheadsUnSane-wDr7JfnmEI2cSF06 descartado: no es bueno (nada, nota 3: Es solo conduccion y un comentario normal sin gracia ni accion.)
+2026-12-22T21:04 https://www.twitch.tv/elcalvolol/clip/UninterestedRoundSandpiperWutFace-lgefbWIae_k5qB__ descartado: no es bueno (nada, nota 3: Falta contexto claro y es un momento random en el súper que no aporta gracia.)
+2026-12-22T21:04 https://www.twitch.tv/lopezfnx/clip/SmallGrotesqueCormorantKreygasm-SV8V8UqZsm85-hAT descartado: no es bueno (nada, nota 3: Es una broma simple en un supermercado sin gracia real ni contexto potente.)
+2026-12-22T21:05 https://www.twitch.tv/lapizarradeandres/clip/AmorphousCredulousDonutVoHiYo-Ihu3jRoJA86tOZdT descartado: no es bueno (nada, nota 2: Es un clip de debate político y sucesos en televisión, no encaja con humor ni gameplay.)
+2026-12-22T21:06 https://www.twitch.tv/lopezfnx/clip/CallousLovelyEggTTours-n7ljg8r0XHgXTyAt descartado: no es bueno (nada, nota 3: Falta contexto claro y es charla interna de streamers sin gracia universal.)
