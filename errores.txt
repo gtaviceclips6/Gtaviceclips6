@@ -3459,3 +3459,9 @@
 2026-12-23T10:27 https://www.twitch.tv/illojuan/clip/DiligentUglyPterodactylFutureMan-mIfZlDAbyeZz58qw descartado: no es bueno (nada, nota 3: Es solo la intro o pantalla estática de un directo, no pasa nada relevante.)
 2026-12-23T10:28 https://www.twitch.tv/illojuan/clip/ProductiveAltruisticArugulaTooSpicy-Jc34ud7coqk6olvF ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 2026-12-23T10:28 https://www.twitch.tv/robertocein/clip/ClearSecretiveMonitorTooSpicy-9Y22Ks8g2Vgev5xE ERROR: unable to download video data: HTTP Error 403: Forbidden
+2026-12-23T15:09 https://www.twitch.tv/illojuan/clip/DeafAbnegateTeaSquadGoals-U39nQfSdrOtETjff descartado: no es bueno (nada, nota 3: Es solo IlloJuan comentando y jugando sin ninguna reaccion especial ni momento gracioso.)
+2026-12-23T15:12 https://www.twitch.tv/auronplay/clip/PleasantSmellyTriangleFUNgineer-cOvS857aOnzPMuKa Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-23T15:17 https://www.twitch.tv/rxiirl/clip/EncouragingCautiousPresidentSMOrc-1ul_jyUer8tTJX4H descartado: los virales solo pasan si la IA los ve graciosos (la IA no responde)
+2026-12-23T15:19 https://www.twitch.tv/auronplay/clip/SmoothAmericanAlmondCurseLit-XlSxjkylhe9MY-yx Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-23T15:21 https://www.twitch.tv/illojuan/clip/AntediluvianFlaccidStarlingDoggo-WClFqAQwO4OYCdcy Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-23T15:21 https://www.twitch.tv/agorafutbol/clip/RamshackleJazzyMagpieFutureMan-gu1ewrAgevIqeUjc descartado: no es bueno (nada, nota 2: Es un debate de fútbol y solo mencionan GTA V de pasada sin gracia ni contexto.)
