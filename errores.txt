@@ -3480,3 +3480,7 @@
 2026-12-23T19:26 https://www.twitch.tv/rubius/clip/AgreeableBloodySeahorseDoritosChip--IqB_0dqiYkqtswn Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-23T19:28 https://www.twitch.tv/rubius/clip/SassyAntediluvianEchidnaWutFace-mXRLcCO1SGvLTia6 descartado: no es bueno (nada, nota 3: Es solo Rubius conduciendo y comentando una jugada sin gracia especial ni momento impactante.)
 2026-12-23T19:28 https://www.twitch.tv/auronplay/clip/FurryDepressedMeatloafWTRuck-F7UiRDgOfVdn1vW2 descartado: no es bueno (nada, nota 3: Es solo charla monótona del streamer sin ninguna situación graciosa ni juego.)
+2026-12-23T20:56 https://www.twitch.tv/agustin51/clip/CautiousSucculentAubergineOpieOP-KriXf1odjI5vFmsF Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-23T20:56 https://www.twitch.tv/peereira7/clip/BloodyRefinedBubbleteaCorgiDerp-J8jIU1UbOtBf7gSJ descartado: no es bueno (nada, nota 3: Comentario fuera de lugar y contexto confuso sin gracia real.)
+2026-12-23T20:57 https://www.twitch.tv/agustin51/clip/StrangeBoredMacaroniKeyboardCat-UighCciP3rTFqVnw descartado: no es bueno (nada, nota 3: Es solo una partida normal de Minecraft hablando, sin ninguna gracia especial ni fail.)
+2026-12-23T20:57 https://www.twitch.tv/illojuan/clip/BlindingRichPigPJSalt-Xfrc9cR9ELED7xyO Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
