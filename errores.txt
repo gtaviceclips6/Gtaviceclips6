@@ -3449,3 +3449,13 @@
 2026-12-23T01:47 https://www.twitch.tv/caresapo/clip/HealthyDeadKathyHeyGirl-SyM5MKqbiIfvghN5 descartado: no es bueno (nada, nota 2: Es solo el streamer dando su opinión sobre un videojuego sin ninguna reacción graciosa.)
 2026-12-23T01:47 https://www.twitch.tv/marinaifx/clip/StormyAmazingMetalTakeNRG-bqXbLGZZb9jDhYjC descartado: no es bueno (nada, nota 3: Falta contexto claro y la reaccion es floja para redes sociales.)
 2026-12-23T01:48 https://www.twitch.tv/mumusiraneitor/clip/CaringAwkwardAubergineFloof-8GjJR2cFZ0WwKzuo descartado: no es bueno (nada, nota 3: Conversación informal sin gracia ni acción destacable que enganche.)
+2026-12-23T10:23 https://www.twitch.tv/el_yuste/clip/EsteemedObservantGrouseDatBoi-ZlVZMnOyR4qOgjN_ descartado: no es bueno (nada, nota 3: Es charla opinativa y debate sin humor ni accion destacable.)
+2026-12-23T10:23 https://www.twitch.tv/illojuan/clip/CarefulDignifiedEggMau5-xp0rFNMYt1W1S01D descartado: demasiado corto (6 s)
+2026-12-23T10:24 https://www.twitch.tv/illojuan/clip/BraveSolidFriesGrammarKing-1d9MNhDl864y3e3U Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-23T10:24 https://www.twitch.tv/ache/clip/GlamorousZealousSashimiDancingBaby-xAVC9dY-Jr2PjlIq descartado: no es bueno (nada, nota 3: Es solo charla de inicio de directo, no pasa nada gracioso ni impactante.)
+2026-12-23T10:25 https://www.twitch.tv/dokamdave/clip/RelievedYawningSnakeStrawBeary-k2zbEphdYs_5uoYb descartado: no es bueno (nada, nota 2: Es solo el saludo inicial de un directo hablando sin gracia ni contenido relevante.)
+2026-12-23T10:25 https://www.twitch.tv/ache/clip/TransparentRelievedHippoEleGiggle-G0oWgSr6pAgkVgP1 descartado: no es bueno (nada, nota 3: Es solo un agradecimiento de subs con nombres raros, sin gracia ni accion destacable.)
+2026-12-23T10:27 https://www.twitch.tv/illojuan/clip/AmorphousRamshackleStarlingTheTarFu-ODHaEJ0smR_2n6RF Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-23T10:27 https://www.twitch.tv/illojuan/clip/DiligentUglyPterodactylFutureMan-mIfZlDAbyeZz58qw descartado: no es bueno (nada, nota 3: Es solo la intro o pantalla estática de un directo, no pasa nada relevante.)
+2026-12-23T10:28 https://www.twitch.tv/illojuan/clip/ProductiveAltruisticArugulaTooSpicy-Jc34ud7coqk6olvF ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-23T10:28 https://www.twitch.tv/robertocein/clip/ClearSecretiveMonitorTooSpicy-9Y22Ks8g2Vgev5xE ERROR: unable to download video data: HTTP Error 403: Forbidden
