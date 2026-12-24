@@ -3526,3 +3526,7 @@
 2026-12-24T19:01 https://www.twitch.tv/rxiirl/clip/BenevolentEncouragingCobbler4Head-LObBs8r2XHhXYvv4 descartado: no es bueno (nada, nota 4: Es una jugada de Rocket League, no es contenido de GTA y requiere contexto del juego.)
 2026-12-24T19:01 https://www.twitch.tv/vegetta777/clip/StylishSpicyMochaKevinTurtle-1PNiWxuDCLFDl2iE descartado: no es bueno (nada, nota 3: Conversación interna y repetitiva de Minecraft sin gracia fuera de contexto.)
 2026-12-24T19:01 https://www.twitch.tv/paache_/clip/LachrymoseCoweringAntelopeDoubleRainbow-Z4jwVQa4OUAqmATS descartado: no es bueno (nada, nota 3: Es un gol normal de Rocket League sin mayor repercusión ni gracia.)
+2026-12-24T20:52 https://www.twitch.tv/4fungamingg/clip/HardBillowingFoxKappaClaus-03lxsHUcn7N7spLa descartado: no es bueno (nada, nota 2: Es un tutorial aburrido mostrando menús de configuración sin ninguna gracia ni escena visualmente impactante.)
+2026-12-24T20:53 https://www.twitch.tv/iaaras2/clip/HeadstrongRealBeaverWoofer-9SqIefLZmuS-dKK4 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-24T20:53 https://www.twitch.tv/iaaras2/clip/CrowdedAntsyEchidnaOSkomodo-gF5j1h6V3VDK618L descartado: no es bueno (nada, nota 2: Es solo una streamer cocinando sin ninguna reaccion graciosa ni momento destacable.)
+2026-12-24T20:53 https://www.twitch.tv/horcus/clip/FineObservantShallotPrimeMe-kIgsavrJ8MbSw-3p descartado: no es bueno (nada, nota 2: Es charla normal jugando, no pasa nada gracioso ni impactante.)
