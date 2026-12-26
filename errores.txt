@@ -3594,3 +3594,9 @@
 2026-12-26T10:22 https://www.twitch.tv/teshrak/clip/FairBrightMooseMau5-J0T6XdvSyoC10bUT descartado: no es bueno (nada, nota 3: Es solo charla de Twitter jugando al LoL, falta contexto y gracia.)
 2026-12-26T10:23 https://www.twitch.tv/norrisman/clip/ExquisiteProductiveSnailFrankerZ-R9SoRr_NK4to3iE9 descartado: no es bueno (nada, nota 2: No pasa nada relevante, solo gameplay sin audio ni reaccion destacable del streamer.)
 2026-12-26T10:24 https://www.twitch.tv/peereira7_offline/clip/FunnySecretiveDinosaurVoHiYo-0blNu7-M1Uv2G51i Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-26T14:27 https://www.twitch.tv/sirmaza/clip/DifficultSullenCheesePupper-ttvBvMk7WCX4_eVI Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-26T14:29 https://www.twitch.tv/knekro/clip/PerfectBrightFalconPanicVis-trFJTlybYquZfqCP Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-26T14:30 https://www.twitch.tv/knekro/clip/FreezingCarefulSowCclamChamp-ug36B4UFyMPYRA6P descartado: no es bueno (nada, nota 3: Conversación de juego genérica sin contexto ni gracia especial para redes.)
+2026-12-26T14:30 https://www.twitch.tv/zeling/clip/SmoggyHonorableBeefWoofer-yx6D6J7WeeohKD8E descartado: no es bueno (nada, nota 3: Es solo un comentario opinando sobre la edad de otro streamer sin gracia especial.)
+2026-12-26T14:30 https://www.twitch.tv/sirmaza/clip/VainAbrasiveParrotHeyGirl-GhugxlrxX7BtsIzi descartado: no es bueno (nada, nota 3: Es una charla reflexiva sobre jugar relajado, sin humor ni salseo fuerte.)
+2026-12-26T14:30 https://www.twitch.tv/zeling/clip/AdorableJollyCarabeefAMPTropPunch-4a-rdTUKRb9v57y- descartado: no es bueno (nada, nota 3: Comentario aleatorio sobre un tema random de internet, falta contexto y gracia.)
