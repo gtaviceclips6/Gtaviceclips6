@@ -3634,3 +3634,5 @@
 2026-12-26T22:12 https://www.twitch.tv/chousita___/clip/StrongCheerfulSpindleOhMyDog-9E9My3IbHAsMx9bR descartado: no es bueno (nada, nota 3: Es solo un gol normal en un partido de EA FC sin ninguna reaccion especial.)
 2026-12-26T22:15 https://www.twitch.tv/knekro/clip/EntertainingLaconicBananaAliens-b4sEQE4KD-H2yp6x descartado: no es bueno (nada, nota 3: Knekro jugando tranquilamente a un simulador sin reacciones llamativas ni momentos virales.)
 2026-12-26T22:16 https://www.twitch.tv/illojuan/clip/AbstruseFantasticOryxThisIsSparta--GpvQmThrNuywi7H Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-26T23:02 https://www.twitch.tv/paache_/clip/CallousShakingPresidentNerfBlueBlaster-0j1VGyB5E1vquYFl descartado: no es bueno (nada, nota 3: Comentario fuera de lugar y sin gracia real, incumple normas de contenido limpio.)
+2026-12-26T23:02 https://www.twitch.tv/marinaifx/clip/RelatedSwissOpossumHotPokket-pdcWTFjOQjgDm6_k descartado: no es bueno (nada, nota 3: Comentario aleatorio sobre caracoles que requiere contexto y no resulta gracioso fuera de stream.)
