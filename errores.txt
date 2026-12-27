@@ -3664,3 +3664,8 @@
 2026-12-27T13:40 https://www.twitch.tv/rodenasink/clip/RamshackleRealCrabOSsloth-KuauWEykuSvye-cQ descartado: no es bueno (nada, nota 3: Es solo un saludo normal en directo, no tiene suficiente gracia ni contexto.)
 2026-12-27T13:41 https://www.twitch.tv/zeling/clip/CuteDifferentPidgeonBlargNaut-4BUgAkClLj9wu86o descartado: no es bueno (nada, nota 3: Es solo Zeling leyendo un cartel y conduciendo un tractor sin más.)
 2026-12-27T13:41 https://www.twitch.tv/paracetamor/clip/PolishedBadVampireLeeroyJenkins-1iIbTkgVq4AuLaYs descartado: no es bueno (nada, nota 3: Es gameplay de Minecraft sin contexto ni gracia especial que enganche en redes.)
+2026-12-27T14:49 https://www.twitch.tv/paracetamor/clip/ProudDignifiedSwordDogFace-eGWtBjBeFI2b22hy Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-27T14:50 https://www.twitch.tv/sirmaza/clip/KathishVenomousPelicanDoritosChip--ngyO8Hy3bRv4G2n descartado: no es bueno (nada, nota 3: Es solo el final de una jugada de Valorant sin contexto ni gracia especial.)
+2026-12-27T14:50 https://www.twitch.tv/evangelion0/clip/GoldenBelovedWalrusKAPOW-rgH7vOlKRbe5ltQA descartado: no es bueno (nada, nota 3: Es una queja seria del streamer discutiendo con el chat, sin contexto da flojera.)
+2026-12-27T14:52 https://www.twitch.tv/rubius/clip/AbstemiousTransparentBeefBibleThump-07WaQHjxBfLnLZzY descartado: no es bueno (nada, nota 4: Apertura de cartas de Pokémon sin humor explosivo ni contexto de GTA.)
+2026-12-27T14:53 https://www.twitch.tv/arrozydesgracias/clip/HorribleBumblingBubbleteaDxCat-fJbGFuil4AH9WoNY descartado: no es bueno (nada, nota 3: Es solo una charla normal sin contexto ni remate gracioso para redes.)
