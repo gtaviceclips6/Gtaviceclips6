@@ -3642,3 +3642,12 @@
 2026-12-27T02:57 https://www.twitch.tv/staryuuki/clip/PleasantKathishSpindleHeyGuys-Yvse8w_NePrgBPkR descartado: no es bueno (nada, nota 3: Es charla normal y saludos a subs sin gracia ni contexto de juego.)
 2026-12-27T02:57 https://www.twitch.tv/marinaifx/clip/FurtiveAffluentChimpanzeePunchTrees-53QOFDbw_KXd45La descartado: no es bueno (nada, nota 3: Falta contexto claro y la reacción de la streamer no destaca lo suficiente.)
 2026-12-27T02:57 https://www.twitch.tv/tvander/clip/StupidSavoryLorisChocolateRain-bD3xuDymme0WJXOh descartado: no es bueno (nada, nota 3: Falta contexto y conversacion normal de streamers jugando sin momentos impactantes.)
+2026-12-27T05:58 https://www.twitch.tv/juansguarnizo/clip/BlightedSmilingCheetahBloodTrail-8IpU8pMsWtI34hV8 descartado: no es bueno (nada, nota 3: El comentario no tiene suficiente gracia ni el momento es lo bastante impactante para viralizar.)
+2026-12-27T05:58 https://www.twitch.tv/carola/clip/BlueHorribleChoughUWot-0zq-9Xgx4sSJ-SQF descartado: demasiado corto (6 s)
+2026-12-27T05:59 https://www.twitch.tv/staryuuki/clip/SincereBeautifulKeyboardPastaThat-a_0gH5G-7MS4J-3_ descartado: no es bueno (nada, nota 3: Es una cinemática del juego con subtítulos subidos de tono y reacción normal de Staryuuki.)
+2026-12-27T05:59 https://www.twitch.tv/carola/clip/StormyImpartialBottleBrainSlug-nnsGKxoc2HeebF2s descartado: demasiado corto (5 s)
+2026-12-27T05:59 https://www.twitch.tv/carola/clip/AmericanHonorableIcecreamKappaPride-pqHRgqz4bWvYxzpg descartado: demasiado corto (5 s)
+2026-12-27T05:59 https://www.twitch.tv/staryuuki/clip/InventiveSuspiciousFloofJKanStyle-51H19Y3-_ft3TBdg descartado: no es bueno (nada, nota 3: Es solo Staryuuki bailando Just Dance sin ningun fail ni momento especialmente gracioso.)
+2026-12-27T06:00 https://www.twitch.tv/esvandal/clip/LazyPoorCattleSwiftRage-RLExVPZK1WAOlfZq Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-27T06:01 https://www.twitch.tv/esvandal/clip/PlacidFitToadPJSalt-YY2teL7vJ3MopmC1 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-27T06:01 https://www.twitch.tv/jaadezz/clip/ResourcefulBashfulArugulaSwiftRage-GF09uCeOhKOGufvs Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
