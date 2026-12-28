@@ -3675,3 +3675,7 @@
 2026-12-27T20:13 https://www.twitch.tv/peereira7/clip/SoftViscousFinchBatChest-KvciajPDDoa-fFZ3 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-27T20:14 https://www.twitch.tv/gorilon/clip/AssiduousTrappedGoatHotPokket-rvxUSeWSM5jXbegV Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-27T20:16 https://www.twitch.tv/knekro/clip/ThoughtfulPolishedWebCharlieBitMe-poSZBkqsvfkxRrLI Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-28T00:15 https://www.twitch.tv/auronplay/clip/TemperedDrabBacon4Head-n7E1qvXYVvU-5_66 descartado: no es bueno (nada, nota 3: Es charla normal de Auron pidiendo disculpas, sin gracia ni accion destacable.)
+2026-12-28T00:16 https://www.twitch.tv/gorilon/clip/FunnyAlluringHorseradishDerp-wX6HrXj59sZm4j9b descartado: no es bueno (nada, nota 3: Es una conversacion normal jugando a Minecraft, sin contexto no hace gracia.)
+2026-12-28T00:16 https://www.twitch.tv/zeling/clip/SecretiveMoistShrimpOneHand-DYV39a1poVHy7fO3 descartado: no es bueno (nada, nota 3: Muestra un juego random de terror y físicas sin ninguna reacción graciosa o destacable.)
+2026-12-28T00:17 https://www.twitch.tv/tvander/clip/MoralCarefulCobra4Head-cbhtxRtWlvTurHTG descartado: no es bueno (nada, nota 3: Es charla normal y lectura de un libro, requiere contexto de Elitecraft y no es gracioso.)
