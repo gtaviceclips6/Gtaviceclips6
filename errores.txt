@@ -3756,3 +3756,9 @@
 2026-12-29T07:32 https://www.twitch.tv/mumusiraneitor/clip/AcceptableKindEmuNotATK-b5KzjsEtQqy0IKa6 descartado: no es bueno (nada, nota 2: Es solo charla informal sin contexto ni gracia para redes.)
 2026-12-29T07:32 https://www.twitch.tv/illojuan/clip/NurturingConfidentRamenThisIsSparta-SikhSNqbQcdyOOB3 descartado: no es bueno (nada, nota 3: Es solo IlloJuan jugando y comentando una mision sin ninguna reaccion exagerada ni momento viral.)
 2026-12-29T07:32 https://www.twitch.tv/auronplay/clip/BloodyNastyPicklesEleGiggle-ozWrWcsI_U0Ix_tg descartado: no es bueno (nada, nota 3: Comentario flojo robando con tacones, falta dinamismo y humor fuerte para viralizar.)
+2026-12-29T15:59 https://www.twitch.tv/adcshiiro/clip/NurturingHorribleOilDoritosChip-4Nlr5wvxgP7i7Qnn descartado: no es bueno (nada, nota 3: Es una jugada normal de LoL con comentario típico, requiere contexto del juego.)
+2026-12-29T15:59 https://www.twitch.tv/elbokeron/clip/NaiveThirstyLadiesCoolCat-F33lDBykYc0gRVPY descartado: no es bueno (nada, nota 3: Es solo un gameplay confuso sin contexto ni gracia aparente.)
+2026-12-29T16:00 https://www.twitch.tv/llunaclark/clip/UninterestedInventivePangolinKappaRoss-beuIslkTkxemi1l0 descartado: no es bueno (nada, nota 3: Conversación cotidiana sin gracia ni momentos destacados, requiere contexto aburrido.)
+2026-12-29T16:01 https://www.twitch.tv/llunaclark/clip/GenerousObeseUdonJebaited-LOFARlSsmgoW4Jik Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-29T16:01 https://www.twitch.tv/elxokas/clip/FunnyDirtyCheeseDatSheffy-junUaHYnrnljLkOT descartado: no es bueno (nada, nota 3: Es una charla técnica sobre monetización de YouTube, sin gracia ni acción.)
+2026-12-29T16:02 https://www.twitch.tv/auronplay/clip/SpookyPatientToadFunRun-bSTZGAMfWzyPGGtB descartado: no es bueno (nada, nota 4: Es solo Auron pidiendo disculpas por no reconocer a un donador, falta chispa cómica.)
