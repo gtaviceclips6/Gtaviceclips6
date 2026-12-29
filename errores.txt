@@ -3733,3 +3733,8 @@
 2026-12-28T22:48 https://www.twitch.tv/deusamir/clip/StylishThirstySpiderWutFace-gH0Vh-mgZAoXmI8q Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-28T22:49 https://www.twitch.tv/auronplay/clip/FunnyThankfulRavenPJSalt-ws8T0ROnzUASw0z- descartado: no es bueno (nada, nota 3: Es solo charla de Auron comentando rumores sin mostrar gameplay ni nada gracioso.)
 2026-12-28T22:49 https://www.twitch.tv/illojuan/clip/ResilientAbnegateHippoTakeNRG-7Mj9TJ-SJvVpLckH descartado: no es bueno (nada, nota 1: Es solo una intro estatica de illojuan, no hay gameplay ni accion.)
+2026-12-29T02:13 https://www.twitch.tv/dydy/clip/WrongPrettyYamCharlieBitMe-cztb-KX2Z1k5S6Lu Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-29T02:15 https://www.twitch.tv/gorilon/clip/ObliviousBillowingCormorantSMOrc-v3nl5tKGeo3GhNPU Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-29T02:16 https://www.twitch.tv/zeling/clip/CoyAliveLampCoolStoryBro-I9oBgz4fEUKWSgmg Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-29T02:16 https://www.twitch.tv/dydy/clip/PluckyChillyPepperoniAsianGlow-JTlQCJzR0_uqvxAZ descartado: no es bueno (nada, nota 3: Insultos excesivos sin contexto claro y lenguaje no apto para redes.)
+2026-12-29T02:17 https://www.twitch.tv/elxokas/clip/BovineSpicyStapleTheTarFu-EZJzDR9lfWldcvgQ Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
