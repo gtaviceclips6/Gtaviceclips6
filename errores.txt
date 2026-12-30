@@ -3836,3 +3836,9 @@
 2026-12-30T17:17 https://www.twitch.tv/rxiirl/clip/RelievedTacitPelicanKappaPride-_2SgiK4qDWyYS7eA descartado: no es bueno (nada, nota 3: Jugada normal de Rocket League sin reacción graciosa ni momentos espectaculares.)
 2026-12-30T17:18 https://www.twitch.tv/rxiirl/clip/NeighborlyGrossBillPartyTime-shcE3DsxUSvhbhrN Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-30T17:18 https://www.twitch.tv/suzyroxx/clip/CrypticBitterClamPeoplesChamp-kXYvkjRpk2_CfP3a Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T21:42 https://www.twitch.tv/marinaifx/clip/RenownedPunchySheepDancingBaby-k63ynsH1ygC0auXi Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T21:42 https://www.twitch.tv/srguillester/clip/MuddySmilingCheetahWutFace-PjkygP96SltkDYL8 descartado: no es bueno (nada, nota 3: Es solo gameplay de Geometry Dash sin reacciones exageradas ni momentos virales.)
+2026-12-30T21:42 https://www.twitch.tv/srguillester/clip/SincereCalmBatPMSTwin-b6LeRB6YevavKidA Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T21:43 https://www.twitch.tv/tvander/clip/CogentZealousGalagoBCouch-bQtqviE57IoLeq6C Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T21:45 https://www.twitch.tv/baxbeast/clip/DeadDifferentOstrichKappa-K-nRFPqryGt_Qn5p descartado: no es bueno (nada, nota 3: Es solo un streamer navegando por menús y hablando, sin acción ni momentos graciosos.)
+2026-12-30T21:45 https://www.twitch.tv/juniorhealy/clip/StrangeEnchantingCrocodileKappaWealth-LApP6OInoaYaD_ZE descartado: no es bueno (nada, nota 3: Es solo un comentario de charla normal analizando un programa, sin gracia explosiva.)
