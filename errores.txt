@@ -3815,3 +3815,9 @@
 2026-12-30T06:59 https://www.twitch.tv/danielaazuaje_/clip/SmoothBoredJaguarFUNgineer-pNOlugZFj-7Vw5TU descartado: no es bueno (nada, nota 3: Charla casual de la streamer hablando de su ropa, sin humor ni juego.)
 2026-12-30T06:59 https://www.twitch.tv/tiscofn/clip/LachrymoseBlushingTruffleTheTarFu-ndXwF-8VxEOS_rsp descartado: no es bueno (nada, nota 3: Reacción genérica de susto jugando sin gracia destacable.)
 2026-12-30T07:00 https://www.twitch.tv/rubius/clip/GrotesqueAlluringOrcaDeIlluminati-qCeQVPQTd8wXug-S descartado: no es bueno (nada, nota 3: Es solo Rubius explicando su estrategia en el mapa sin que ocurra nada divertido.)
+2026-12-30T15:35 https://www.twitch.tv/agustin51/clip/TubularSpotlessNostrilRickroll-Zk3hC-HJXWuSuL9l descartado: no es bueno (nada, nota 3: Reaccion floja y charla normal sin contexto potente para redes.)
+2026-12-30T15:36 https://www.twitch.tv/ache/clip/BetterRenownedSrirachaFrankerZ-nW5HUFeBQNBi3jND Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T15:36 https://www.twitch.tv/bystaxx/clip/FrailAgileJalapenoWOOP-8EX1MQyJ1UeTzSob Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T15:38 https://www.twitch.tv/bystaxx/clip/PerfectOilyCrabBlargNaut-_yUFGafv0zdMyb4c Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T15:38 https://www.twitch.tv/adcshiiro/clip/HeartlessVenomousWallabyFUNgineer-TDbv3TG1ziqcAmMZ descartado: no es bueno (nada, nota 3: Reaccion exagerada sin gracia clara y juego poco visual para publico general.)
+2026-12-30T15:39 https://www.twitch.tv/elxokas/clip/HilariousBoringLasagnaRedCoat-nP7jZVpKwhuTNI9I descartado: no es bueno (nada, nota 3: Es una opinion politica seria, no es gracioso ni una escena de juego.)
