@@ -3799,3 +3799,5 @@
 2026-12-29T23:57 https://www.twitch.tv/titochapee/clip/SneakyShinyLettuceRickroll-dTURtN5G0WheZ-hd Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-29T23:58 https://www.twitch.tv/vegetta777/clip/TriangularKathishDotterelOSfrog-72dXJ9uaLIN-iEof descartado: no es bueno (nada, nota 4: Es solo una carrera normal con comentarios de conduccion tipicos, falta un momento realmente epico o gracioso.)
 2026-12-29T23:58 https://www.twitch.tv/auronplay/clip/DelightfulAlluringVultureStinkyCheese-S7wJ5lvXLf_XL_ik descartado: no es bueno (nada, nota 3: Es solo Auron comentando y lootear sin gracia ni acción destacable.)
+2026-12-30T02:59 https://www.twitch.tv/elxokas/clip/BigToughJuiceGrammarKing-LapSxJOl0Bhq26mZ descartado: no es bueno (nada, nota 3: Es solo el Xokas explicando mecánicas de raid sin contexto gracioso real.)
+2026-12-30T03:01 https://www.twitch.tv/gorilon/clip/RacyTamePepperMVGame-74WV7Od9sj6LhDC6 Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
