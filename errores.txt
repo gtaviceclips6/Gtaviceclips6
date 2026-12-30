@@ -3821,3 +3821,18 @@
 2026-12-30T15:38 https://www.twitch.tv/bystaxx/clip/PerfectOilyCrabBlargNaut-_yUFGafv0zdMyb4c Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-30T15:38 https://www.twitch.tv/adcshiiro/clip/HeartlessVenomousWallabyFUNgineer-TDbv3TG1ziqcAmMZ descartado: no es bueno (nada, nota 3: Reaccion exagerada sin gracia clara y juego poco visual para publico general.)
 2026-12-30T15:39 https://www.twitch.tv/elxokas/clip/HilariousBoringLasagnaRedCoat-nP7jZVpKwhuTNI9I descartado: no es bueno (nada, nota 3: Es una opinion politica seria, no es gracioso ni una escena de juego.)
+2026-12-30T17:09 https://www.twitch.tv/agustin51/clip/SassyEnchantingRadishPrimeMe-oc-ORyTk2vFxNzeP descartado: no es bueno (nada, nota 3: Muerte típica de Minecraft sin contexto ni gracia especial para redes.)
+2026-12-30T17:10 https://www.twitch.tv/agustin51/clip/DullPiercingCheetahNononoCat-Xd1HslihAMlFnmXE Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T17:10 https://www.twitch.tv/peereira7/clip/DepressedDirtyNewtBatChest--lA9iZDItPRqdCVm Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T17:11 https://www.twitch.tv/peereira7/clip/ArtsyHealthyKleeFailFish-bc8bu7cXYa2_EXYV Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T17:12 https://www.twitch.tv/skain/clip/AmorphousBraveOryxChocolateRain-Sgu6R6tvTJKdv3RG descartado: no es bueno (nada, nota 3: Conversación de Minecraft sin gracia ni contexto suficiente para viralizar.)
+2026-12-30T17:12 https://www.twitch.tv/staryuuki/clip/MiniatureSnappyMonkeyOSsloth-YaPoWv4cLkqLF8Oj descartado: demasiado corto (8 s)
+2026-12-30T17:12 https://www.twitch.tv/staryuuki/clip/ElatedTenderSnakeMrDestructoid-wpmYV6UPjl0F7q4o descartado: demasiado corto (6 s)
+2026-12-30T17:12 https://www.twitch.tv/densitta/clip/ConfidentArbitraryEagleDxAbomb-Pxc1HEXNzTkXrwws descartado: no es bueno (nada, nota 3: Conducir y chocar sin más no tiene gracia ni destaca.)
+2026-12-30T17:13 https://www.twitch.tv/vegetta777/clip/FineWiseOrcaKappaRoss-E2rnERgWYEdhlsEt Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T17:13 https://www.twitch.tv/arandana_/clip/SecretiveShakingClintmullinsNerfRedBlaster-_jry6ApMXh2dFqnj descartado: no es bueno (nada, nota 3: Conversación informal de fin de stream sin contexto gracioso o relevante para el juego.)
+2026-12-30T17:14 https://www.twitch.tv/menostrece/clip/TriangularInquisitiveKangarooWOOP-YQm0136gScjFBWPJ Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T17:15 https://www.twitch.tv/adcshiiro/clip/LachrymoseBigCiderDoggo-eI23RCjzudoma8pK descartado: no es bueno (nada, nota 2: Es un gameplay de League of Legends aburrido sin ninguna situacion graciosa ni relevante.)
+2026-12-30T17:17 https://www.twitch.tv/rxiirl/clip/RelievedTacitPelicanKappaPride-_2SgiK4qDWyYS7eA descartado: no es bueno (nada, nota 3: Jugada normal de Rocket League sin reacción graciosa ni momentos espectaculares.)
+2026-12-30T17:18 https://www.twitch.tv/rxiirl/clip/NeighborlyGrossBillPartyTime-shcE3DsxUSvhbhrN Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-30T17:18 https://www.twitch.tv/suzyroxx/clip/CrypticBitterClamPeoplesChamp-kXYvkjRpk2_CfP3a Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
