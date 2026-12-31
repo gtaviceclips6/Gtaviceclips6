@@ -3905,3 +3905,9 @@
 2026-12-31T17:31 https://www.twitch.tv/elxokas/clip/CleverImpossibleClipzOSsloth-RcZwtLs9NtrUt0EK descartado: no es bueno (nada, nota 3: Es una charla reflexiva del streamer hablando solo, sin humor ni salseo real.)
 2026-12-31T17:31 https://www.twitch.tv/rubius/clip/SourBenevolentWheelStrawBeary-TluaherzbpM82DQG descartado: no es bueno (nada, nota 3: Es solo conduccion y charla normal del juego sin ningun momento gracioso o impactante.)
 2026-12-31T17:33 https://www.twitch.tv/vegetta777/clip/CloudyAbrasiveMelonHassanChop-jP11uGB65CluawPk Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-31T22:09 https://www.twitch.tv/peereira7/clip/PiliablePlacidCiderFailFish--C3VP1sxVVCEDASm descartado: no es bueno (nada, nota 3: Es solo un streamer quejándose de un bug de Minecraft sin gracia especial.)
+2026-12-31T22:09 https://www.twitch.tv/knekro/clip/StylishKathishArtichokeRalpherZ-gICRRY5Ag8Nn0Rpu descartado: no es bueno (nada, nota 3: Es solo un streamer despidiendo el año de forma normal, falta contexto y humor.)
+2026-12-31T22:11 https://www.twitch.tv/peereira7/clip/CogentPuzzledBobaANELE-lZ2bAWYF3QidvgII Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-31T22:11 https://www.twitch.tv/deargia/clip/SuspiciousBigPuppyPogChamp-7MAppvyMaUUMy05l descartado: no es bueno (nada, nota 3: Charla casual sobre ropa sin ningun momento gracioso o relevante para viralizar.)
+2026-12-31T22:13 https://www.twitch.tv/vegetta777/clip/SleepyWrongBubbleteaPraiseIt-eF3DbOPcq4xFJMFA descartado: no es bueno (nada, nota 3: Comentario fuera de contexto y poco relevante para formato corto de humor general.)
+2026-12-31T22:15 https://www.twitch.tv/knekro/clip/SpikyBadTurtleKeepo-vaQ_NIedV-sAhBLm Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
