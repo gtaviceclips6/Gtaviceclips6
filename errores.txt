@@ -3860,3 +3860,8 @@
 2026-12-31T00:00 https://www.twitch.tv/rubius/clip/EvilObliqueRaccoonBleedPurple-PWRns8HT50t9FWdc descartado: no es bueno (nada, nota 3: Es solo Rubius explicando una ruta en el mapa y abriendo menús sin ninguna gracia.)
 2026-12-31T00:01 https://www.twitch.tv/illojuan/clip/SuspiciousPeppyGaurPanicVis-CYiTJTuo727IGGwq Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2026-12-31T00:02 https://www.twitch.tv/illojuan/clip/ThoughtfulDirtyMomBibleThump-6-xXYEJyWqibCOcc Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-31T03:03 https://www.twitch.tv/elfedelobo/clip/CheerfulJollyDinosaurDatBoi-xNVFCDCHyvyvn_5T Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-31T03:04 https://www.twitch.tv/baxbeast/clip/StrangeCalmPassionfruitEleGiggle-gmupi-FGliVJuLfH Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2026-12-31T03:04 https://www.twitch.tv/knekro/clip/FairSuperGiraffeUWot-B6jDc05qUBGEBtNY descartado: no es bueno (nada, nota 3: Es una conversacion aburrida de un directo sin contexto claro ni gracia.)
+2026-12-31T03:04 https://www.twitch.tv/larubiadelamesa8/clip/HonorableSuaveRuffWoofer-4DuQocJiy7QpbAcx descartado: no es bueno (nada, nota 3: Es una escena de Danganronpa y la reacción no destaca lo suficiente.)
+2026-12-31T03:06 https://www.twitch.tv/facuuparejas/clip/PoorResoluteDragonBibleThump-_GQ6We_3qsUpAyQH Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
