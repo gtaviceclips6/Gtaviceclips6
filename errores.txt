@@ -3960,3 +3960,9 @@
 2027-01-01T17:47 https://www.twitch.tv/wiccanatv/clip/CrazyBelovedBaboonOSkomodo-0X5JOmxFiWb1Skhh descartado: no es bueno (nada, nota 3: Es solo la streamer comentando un diálogo del juego sin ninguna reacción especial o divertida.)
 2027-01-01T17:47 https://www.twitch.tv/bushidoyu/clip/TsundereCoyMallardRedCoat-OsWaE3mNa4IuxF9g descartado: no es bueno (nada, nota 3: Es solo un bug menor de puertas y confusión del streamer sin gracia especial.)
 2027-01-01T17:47 https://www.twitch.tv/bushidoyu/clip/PlainSparklyNostrilM4xHeh-j8hTQTOWWDkK1MSr descartado: no es bueno (nada, nota 3: Es solo la jugadora bajándose del coche y comentando algo sin relevancia ni gracia.)
+2027-01-01T22:32 https://www.twitch.tv/skain/clip/DeadSoftPhoneBlargNaut-jS7JTreY6NvV7X8t Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-01T22:32 https://www.twitch.tv/paache_/clip/KawaiiComfortableRabbitWutFace-JdRXZpb8TZ9FwlNH descartado: no es bueno (nada, nota 3: Es solo una opinion random del streamer, falta gracia o accion clara.)
+2027-01-01T22:32 https://www.twitch.tv/marinaifx/clip/RacyAmusedTroutJebaited-wDjxNDvZMWIpceet descartado: no es bueno (nada, nota 3: Es una charla sobre invitaciones a un evento que requiere contexto de otros streamers.)
+2027-01-01T22:33 https://www.twitch.tv/skain/clip/TalentedPrettyElephantOpieOP-3uG3IxeORnzflAKZ descartado: no es bueno (nada, nota 3: Es solo charla divagando del streamer sin contexto gracioso ni acción relevante.)
+2027-01-01T22:34 https://www.twitch.tv/paache_/clip/GoldenWildGorillaBrainSlug-E2ArzjhoKtS2z0Hz Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-01T22:34 https://www.twitch.tv/silithur/clip/PeppyLazyCurlewTBTacoLeft-TQ240xySGbLBk1Qj descartado: no es bueno (nada, nota 3: Es una charla aleatoria construyendo en Minecraft sin remate gracioso ni contexto suficiente.)
