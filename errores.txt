@@ -3925,3 +3925,9 @@
 2026-12-31T23:49 https://www.twitch.tv/02pomyu/clip/SassySmoothHerbsPipeHype-uehKq5AVyAbOkpRD descartado: no es bueno (nada, nota 3: Conversación casual sin contexto ni gracia especial para redes)
 2026-12-31T23:49 https://www.twitch.tv/iaaras2/clip/BlatantApatheticAntHoneyBadger-kx5s8z7kvmKWLGAL descartado: no es bueno (nada, nota 2: Es una charla aburrida sin contexto ni gracia, solo peinándose en directo.)
 2026-12-31T23:50 https://www.twitch.tv/iaaras2/clip/ShyBovineGarlicKappaWealth-EH_IWP8yhzlBX3u7 descartado: no es bueno (nada, nota 2: Estaba peinándose y hablando normal sin nada de gracia ni salseo.)
+2027-01-01T03:08 https://www.twitch.tv/xurreriaivette/clip/FuriousExuberantQueleaBuddhaBar-RDEz3INvMoul3ICI Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-01T03:08 https://www.twitch.tv/tvander/clip/SuaveInspiringDragonflyCeilingCat-qZnuiCEWWr2gQ9ob descartado: no es bueno (nada, nota 3: Es una reflexion personal y sincera de Ander, sin gracia ni accion para redes.)
+2027-01-01T03:09 https://www.twitch.tv/marinaifx/clip/PhilanthropicKindPigVoteYea-MNKQcqeGzP7bmpWl descartado: no es bueno (nada, nota 3: Es solo un agradecimiento de raid rutinario sin ningun contenido gracioso o especial.)
+2027-01-01T03:10 https://www.twitch.tv/marinaifx/clip/ElegantTenuousMacaroniMVGame-AsoyzZRcP3et3FSM Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-01T03:11 https://www.twitch.tv/knekro/clip/IncredulousHonorableOilDAESuppy-K6vzKgzh2f5G562Y Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-01T03:11 https://www.twitch.tv/aurorafractubela_uwu/clip/PlayfulEndearingFungusRiPepperonis-Lve4Hi0CaWVD24w- descartado: no es bueno (nada, nota 2: Es solo la streamer haciendo ASMR sin contexto ni situaciones de juego o comedia.)
