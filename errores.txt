@@ -4009,3 +4009,9 @@
 2027-01-02T07:05 https://www.twitch.tv/facuuparejas/clip/FineShinySkunkDendiFace-rz5RSPyj1rbFagiV Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
 2027-01-02T07:05 https://www.twitch.tv/facuuparejas/clip/ImportantPunchyWolfUncleNox-zENB0pdOlfLL0Abb descartado: no es bueno (nada, nota 3: Es una jugada normal de Dead by Daylight sin ningun elemento gracioso o destacado.)
 2027-01-02T07:06 https://www.twitch.tv/ivetirri/clip/PolishedApatheticMoonPeoplesChamp-3n9Lecc8ejuxgjOb Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-02T14:51 https://www.twitch.tv/bystaxx/clip/HungryTastyPeafowlPeteZarollTie-SNUM6aCz_1HxeYsv Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-02T14:52 https://www.twitch.tv/reventxz/clip/RelievedMoralMushroomBibleThump-20HMsuTUTwdWfC5h descartado: no es bueno (nada, nota 3: Es solo un comentario largo de una partida de LoL sin un remate gracioso evidente.)
+2027-01-02T14:55 https://www.twitch.tv/unitis_unitis/clip/ArtsyAnnoyingHareJKanStyle-eDc2BpPY0_H_8krY Telegram no aceptó el vídeo: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+2027-01-02T14:56 https://www.twitch.tv/skain/clip/DeafBreakablePlumberWoofer-tLjxWVisQh2kIofL descartado: no es bueno (nada, nota 3: Es una opinion seria y reflexiva sobre el LoL, sin humor ni accion.)
+2027-01-02T14:56 https://www.twitch.tv/zeling/clip/UglyGenerousBasenjiM4xHeh-zrZ9jVuzirvrgykh descartado: no es bueno (nada, nota 3: Es una batallita contada hablando sin gracia visual ni un remate verdaderamente divertido.)
+2027-01-02T14:57 https://www.twitch.tv/skain/clip/BrightScaryGnatPhilosoraptor-dhib6GUMteGbGKvk descartado: no es bueno (nada, nota 3: Conversación aburrida entre streamers sin gracia ni contexto suficiente para TikTok.)

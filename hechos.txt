@@ -706,6 +706,7 @@ https://www.twitch.tv/bystaxx/clip/FrailAgileJalapenoWOOP-8EX1MQyJ1UeTzSob
 https://www.twitch.tv/bystaxx/clip/GeniusVainHabaneroDxAbomb-SpZamujJRsR-3-8s
 https://www.twitch.tv/bystaxx/clip/GoldenAltruisticBasenjiKappaClaus-LRrziH6cbzr2BvmT
 https://www.twitch.tv/bystaxx/clip/HotExuberantAppleRedCoat-WP1NLC5LmIt0IVTP
+https://www.twitch.tv/bystaxx/clip/HungryTastyPeafowlPeteZarollTie-SNUM6aCz_1HxeYsv
 https://www.twitch.tv/bystaxx/clip/InquisitiveExuberantRaccoonPipeHype-S-Nv55_lkDS-8EV1
 https://www.twitch.tv/bystaxx/clip/KawaiiMildSandpiperMingLee-nN_podOtIt2Nu69c
 https://www.twitch.tv/bystaxx/clip/KnottyFreezingBearTF2John-rbasKx1gxwYdafwR
@@ -3530,6 +3531,7 @@ https://www.twitch.tv/reventxz/clip/LachrymoseSmallDinosaurOSsloth-63SWo6ke8gfPE
 https://www.twitch.tv/reventxz/clip/NiceRepleteDiamondThisIsSparta-UH8-PxKqhub5GOjv
 https://www.twitch.tv/reventxz/clip/PreciousJazzyWhaleKAPOW-OWS8qYB-HWHNw7Kh
 https://www.twitch.tv/reventxz/clip/PrettiestDeliciousMarjoramWoofer-a4wpAP9Rx-Rqkpzh
+https://www.twitch.tv/reventxz/clip/RelievedMoralMushroomBibleThump-20HMsuTUTwdWfC5h
 https://www.twitch.tv/reventxz/clip/SweetUninterestedBubbleteaDAESuppy-fHSBtSrXWVmwk22F
 https://www.twitch.tv/reventxz/clip/TallColdCakeArsonNoSexy-dCPG37qBp-_IDRYe
 https://www.twitch.tv/reventxz/clip/WrongFilthyDootJonCarnage-eExoZSDLKfKtxMox
@@ -4050,9 +4052,11 @@ https://www.twitch.tv/skain/clip/AwkwardMotionlessBibimbapPrimeMe-OcfN7wKiywHiij
 https://www.twitch.tv/skain/clip/BashfulFrozenFoxNerfBlueBlaster-dbvkyOwtu5JS83pX
 https://www.twitch.tv/skain/clip/BoldBovineIguanaKreygasm-5rtElkIaMG1XyQUJ
 https://www.twitch.tv/skain/clip/BoringSavoryBearCoolCat-3873x9l_z1o9qV7c
+https://www.twitch.tv/skain/clip/BrightScaryGnatPhilosoraptor-dhib6GUMteGbGKvk
 https://www.twitch.tv/skain/clip/ClumsyFantasticCobraPeanutButterJellyTime-9Mqc0PBWCs8SRgMU
 https://www.twitch.tv/skain/clip/CreativeRichNeanderthalDatSheffy-mtM2thdJoNHPFFyX
 https://www.twitch.tv/skain/clip/DeadSoftPhoneBlargNaut-jS7JTreY6NvV7X8t
+https://www.twitch.tv/skain/clip/DeafBreakablePlumberWoofer-tLjxWVisQh2kIofL
 https://www.twitch.tv/skain/clip/DoubtfulFunTaroRedCoat-l3gjqy2Qhhpj51h4
 https://www.twitch.tv/skain/clip/ElegantQuaintMarjoramUWot-IhS9NW-VcVtn4LnA
 https://www.twitch.tv/skain/clip/EnjoyableIncredulousJaguarTwitchRPG-D02SZ_rwx4VUmAoV
@@ -4501,6 +4505,7 @@ https://www.twitch.tv/tvander/clip/SuaveSwissTildeOhMyDog-6RRtn4-KJ-H_b0fM
 https://www.twitch.tv/tvander/clip/VenomousRelatedMeerkatJebaited--fH3UfOs9gk-7Wa0
 https://www.twitch.tv/tvander/clip/YummyCoweringKaleWutFace-4SkmBhItdlwz0VND
 https://www.twitch.tv/uafg/clip/FurtiveAdventurousOkapiPipeHype-_HBlgPolfBbNwXmK
+https://www.twitch.tv/unitis_unitis/clip/ArtsyAnnoyingHareJKanStyle-eDc2BpPY0_H_8krY
 https://www.twitch.tv/utbh_oficial/clip/AmazingCaringSowTriHard-FRgOZQLII6p_CJ1r
 https://www.twitch.tv/utbh_oficial/clip/PoisedLuckyBulgogiDancingBanana-HGfqKEH6z7LtuzSf
 https://www.twitch.tv/v1nchenso7/clip/FurtiveCulturedPeanutOptimizePrime-aNXS5J9e0Mu8Nb4O
@@ -4866,6 +4871,7 @@ https://www.twitch.tv/zeling/clip/TransparentAnnoyingSquirrelHumbleLife-oSBr5MNW
 https://www.twitch.tv/zeling/clip/TrappedBoldThymeChefFrank-G-04kBlHGRSEp3OC
 https://www.twitch.tv/zeling/clip/TrappedObeseTeaStoneLightning-wYAZSsah-8t9jA3O
 https://www.twitch.tv/zeling/clip/TsundereGrossDaikonWTRuck-15uG7HFFHerrp5L5
+https://www.twitch.tv/zeling/clip/UglyGenerousBasenjiM4xHeh-zrZ9jVuzirvrgykh
 https://www.twitch.tv/zeling/clip/VictoriousGlamorousCobblerBudStar-Nvj_Ps6wXs656hNp
 https://www.twitch.tv/zeling/clip/ViscousSavageDonutVoteNay-aHFx6hCO6MUdGQjz
 https://www.twitch.tv/zeling/clip/WealthyPolishedRuffTriHard-JQkLbIoQTdlSTCgc
